@@ -1,0 +1,273 @@
+%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#F59E0B'}}}%%
+
+erDiagram
+    %% Core Entities
+    
+    USERS {
+        int id PK
+        string email UK
+        string name
+        string role "admin|manager|analyst|operator"
+        string password_hash
+        boolean is_active
+        timestamp last_login
+        timestamp created_at
+    }
+    
+    CUSTOMERS {
+        int id PK
+        string company_name
+        string contact_name
+        string email
+        string phone
+        string address
+        string city
+        string state
+        string zip
+        string country
+        decimal credit_limit
+        string payment_terms
+        boolean is_active
+        timestamp created_at
+    }
+    
+    CARRIERS {
+        int id PK
+        string name
+        string code UK
+        string type "LTL|FTL|Ocean|Air"
+        string api_provider "TAI|Echo|STG"
+        string scac_code
+        json service_areas
+        boolean is_active
+        timestamp created_at
+    }
+    
+    QUOTES {
+        int id PK
+        string quote_number UK
+        int customer_id FK
+        int user_id FK
+        string mode "LTL|FTL|LCL|FCL|Air|Parcel"
+        string status "draft|pending|sent|accepted|rejected|expired"
+        string origin_zip
+        string origin_city
+        string origin_state
+        string destination_zip
+        string destination_city
+        string destination_state
+        decimal total_weight
+        decimal total_volume
+        int pieces
+        string commodity
+        json accessorials
+        decimal freight_cost
+        decimal markup_amount
+        decimal total_price
+        date valid_until
+        text notes
+        timestamp created_at
+        timestamp updated_at
+    }
+    
+    QUOTE_LINE_ITEMS {
+        int id PK
+        int quote_id FK
+        string description
+        string charge_type "freight|accessorial|fee"
+        decimal quantity
+        string unit
+        decimal unit_price
+        decimal total
+    }
+    
+    SHIPMENTS {
+        int id PK
+        string shipment_number UK
+        int quote_id FK
+        int booking_id FK
+        int customer_id FK
+        int carrier_id FK
+        string status "booked|picked_up|in_transit|out_for_delivery|delivered|exception"
+        string pro_number
+        string bol_number
+        date pickup_date
+        date delivery_date
+        date actual_delivery
+        string shipper_name
+        string shipper_address
+        string shipper_city
+        string shipper_state
+        string shipper_zip
+        string consignee_name
+        string consignee_address
+        string consignee_city
+        string consignee_state
+        string consignee_zip
+        decimal weight
+        int pieces
+        text special_instructions
+        timestamp created_at
+        timestamp updated_at
+    }
+    
+    BOOKINGS {
+        int id PK
+        string confirmation_number UK
+        int quote_id FK
+        int customer_id FK
+        int carrier_id FK
+        string status "pending|confirmed|dispatched|cancelled"
+        date pickup_date
+        string pickup_time_window
+        date requested_delivery
+        string reference_number
+        text notes
+        timestamp created_at
+    }
+    
+    ARRIVAL_NOTICES {
+        int id PK
+        string notice_number UK
+        int shipment_id FK
+        int customer_id FK
+        string vessel_name
+        string voyage_number
+        string port_of_discharge
+        date eta
+        date actual_arrival
+        string container_number
+        string seal_number
+        string container_type
+        string customs_entry_number
+        string customs_status "pending|released|hold"
+        date last_free_day
+        decimal storage_charges
+        timestamp created_at
+    }
+    
+    INVOICES {
+        int id PK
+        string invoice_number UK
+        int shipment_id FK
+        int customer_id FK
+        string status "draft|sent|partial|paid|overdue|void"
+        date invoice_date
+        date due_date
+        decimal subtotal
+        decimal tax_amount
+        decimal total_amount
+        decimal amount_paid
+        text notes
+        timestamp created_at
+        timestamp paid_at
+    }
+    
+    INVOICE_LINE_ITEMS {
+        int id PK
+        int invoice_id FK
+        string description
+        decimal quantity
+        string unit
+        decimal unit_price
+        decimal total
+    }
+    
+    RATES {
+        int id PK
+        int carrier_id FK
+        string mode
+        string origin_zip_prefix
+        string destination_zip_prefix
+        string freight_class
+        decimal rate_per_cwt
+        decimal minimum_charge
+        decimal fuel_surcharge_pct
+        date effective_date
+        date expiration_date
+        boolean is_active
+    }
+    
+    CFS_INVENTORY {
+        int id PK
+        int arrival_notice_id FK
+        int shipment_id FK
+        string warehouse_code
+        string location
+        decimal weight
+        decimal volume
+        int pieces
+        string status "received|in_storage|ready|released"
+        date received_date
+        date release_date
+        int free_days
+        decimal daily_storage_rate
+        decimal total_storage_fees
+    }
+    
+    DOCUMENTS {
+        int id PK
+        int shipment_id FK
+        int invoice_id FK
+        string type "BOL|POD|Invoice|Customs|Photo"
+        string filename
+        string file_url
+        int file_size
+        timestamp uploaded_at
+        int uploaded_by FK
+    }
+    
+    ACTIVITY_LOG {
+        int id PK
+        int user_id FK
+        string entity_type
+        int entity_id
+        string action
+        json changes
+        timestamp created_at
+    }
+    
+    EMAIL_QUEUE {
+        int id PK
+        string source "outlook|gmail"
+        string from_email
+        string subject
+        text body
+        string status "pending|processing|processed|error"
+        int quote_id FK
+        json parsed_data
+        timestamp received_at
+        timestamp processed_at
+    }
+    
+    %% Relationships
+    USERS ||--o{ QUOTES : creates
+    USERS ||--o{ ACTIVITY_LOG : generates
+    USERS ||--o{ DOCUMENTS : uploads
+    
+    CUSTOMERS ||--o{ QUOTES : receives
+    CUSTOMERS ||--o{ SHIPMENTS : owns
+    CUSTOMERS ||--o{ BOOKINGS : requests
+    CUSTOMERS ||--o{ INVOICES : billed_to
+    CUSTOMERS ||--o{ ARRIVAL_NOTICES : notified
+    
+    CARRIERS ||--o{ SHIPMENTS : handles
+    CARRIERS ||--o{ BOOKINGS : assigned_to
+    CARRIERS ||--o{ RATES : offers
+    
+    QUOTES ||--o{ QUOTE_LINE_ITEMS : contains
+    QUOTES ||--o| BOOKINGS : converts_to
+    QUOTES ||--o| SHIPMENTS : generates
+    QUOTES ||--o| EMAIL_QUEUE : created_from
+    
+    BOOKINGS ||--o| SHIPMENTS : creates
+    
+    SHIPMENTS ||--o{ DOCUMENTS : has
+    SHIPMENTS ||--o| ARRIVAL_NOTICES : receives
+    SHIPMENTS ||--o| INVOICES : billed_via
+    SHIPMENTS ||--o| CFS_INVENTORY : stored_in
+    
+    INVOICES ||--o{ INVOICE_LINE_ITEMS : contains
+    INVOICES ||--o{ DOCUMENTS : attaches
+    
+    ARRIVAL_NOTICES ||--o| CFS_INVENTORY : tracks

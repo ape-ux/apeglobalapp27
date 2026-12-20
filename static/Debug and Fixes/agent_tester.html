@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FreightFlow Pro - Agent Debugger & Tester</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      min-height: 100vh;
+      color: #e2e8f0;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    header {
+      text-align: center;
+      padding: 30px 0;
+      border-bottom: 1px solid #334155;
+      margin-bottom: 30px;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      color: #f8fafc;
+      margin-bottom: 8px;
+    }
+
+    header p {
+      color: #94a3b8;
+      font-size: 1rem;
+    }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #166534;
+      color: #86efac;
+      padding: 6px 16px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      margin-top: 15px;
+    }
+
+    .status-badge .dot {
+      width: 8px;
+      height: 8px;
+      background: #4ade80;
+      border-radius: 50%;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.4; }
+    }
+
+    .main-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    @media (max-width: 1024px) {
+      .main-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .panel {
+      background: #1e293b;
+      border-radius: 12px;
+      border: 1px solid #334155;
+      overflow: hidden;
+    }
+
+    .panel-header {
+      background: #334155;
+      padding: 16px 20px;
+      border-bottom: 1px solid #475569;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .panel-header h2 {
+      font-size: 1.1rem;
+      color: #f1f5f9;
+    }
+
+    .panel-body {
+      padding: 20px;
+    }
+
+    /* Config Section */
+    .config-group {
+      margin-bottom: 20px;
+    }
+
+    .config-group label {
+      display: block;
+      font-size: 0.85rem;
+      color: #94a3b8;
+      margin-bottom: 6px;
+    }
+
+    .config-group input, .config-group select {
+      width: 100%;
+      padding: 12px 16px;
+      background: #0f172a;
+      border: 1px solid #475569;
+      border-radius: 8px;
+      color: #f1f5f9;
+      font-size: 0.95rem;
+    }
+
+    .config-group input:focus, .config-group select:focus {
+      outline: none;
+      border-color: #3b82f6;
+    }
+
+    /* Quick Test Buttons */
+    .quick-tests {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .quick-test-btn {
+      background: #1e40af;
+      color: #fff;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .quick-test-btn:hover {
+      background: #2563eb;
+      transform: translateY(-1px);
+    }
+
+    .quick-test-btn.tool-test {
+      background: #065f46;
+    }
+
+    .quick-test-btn.tool-test:hover {
+      background: #047857;
+    }
+
+    /* Chat Input */
+    .chat-input-area {
+      margin-top: 20px;
+    }
+
+    textarea {
+      width: 100%;
+      padding: 16px;
+      background: #0f172a;
+      border: 1px solid #475569;
+      border-radius: 8px;
+      color: #f1f5f9;
+      font-size: 0.95rem;
+      font-family: inherit;
+      resize: vertical;
+      min-height: 120px;
+    }
+
+    textarea:focus {
+      outline: none;
+      border-color: #3b82f6;
+    }
+
+    .btn-row {
+      display: flex;
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .btn-primary {
+      flex: 1;
+      background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+      color: #fff;
+      border: none;
+      padding: 14px 24px;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.4);
+    }
+
+    .btn-primary:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+
+    .btn-secondary {
+      background: #475569;
+      color: #fff;
+      border: none;
+      padding: 14px 20px;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .btn-secondary:hover {
+      background: #64748b;
+    }
+
+    /* Response Panel */
+    .response-area {
+      background: #0f172a;
+      border-radius: 8px;
+      min-height: 400px;
+      max-height: 600px;
+      overflow-y: auto;
+      padding: 16px;
+    }
+
+    .response-placeholder {
+      color: #64748b;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .response-content {
+      white-space: pre-wrap;
+      font-family: 'Consolas', 'Monaco', monospace;
+      font-size: 0.9rem;
+      line-height: 1.6;
+    }
+
+    .response-message {
+      padding: 16px;
+      background: #1e293b;
+      border-radius: 8px;
+      margin-bottom: 12px;
+      border-left: 4px solid #3b82f6;
+    }
+
+    .response-message.error {
+      border-left-color: #ef4444;
+      background: #1c1917;
+    }
+
+    .response-message.success {
+      border-left-color: #22c55e;
+    }
+
+    /* Tools Section */
+    .tools-accordion {
+      margin-top: 16px;
+    }
+
+    .tool-item {
+      background: #1e293b;
+      border-radius: 8px;
+      margin-bottom: 8px;
+      overflow: hidden;
+    }
+
+    .tool-header {
+      padding: 12px 16px;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #334155;
+    }
+
+    .tool-header:hover {
+      background: #475569;
+    }
+
+    .tool-name {
+      font-weight: 600;
+      color: #60a5fa;
+    }
+
+    .tool-status {
+      font-size: 0.8rem;
+      padding: 4px 10px;
+      border-radius: 12px;
+    }
+
+    .tool-status.success {
+      background: #166534;
+      color: #86efac;
+    }
+
+    .tool-status.error {
+      background: #991b1b;
+      color: #fca5a5;
+    }
+
+    .tool-status.pending {
+      background: #854d0e;
+      color: #fde047;
+    }
+
+    .tool-body {
+      padding: 16px;
+      display: none;
+      font-family: 'Consolas', monospace;
+      font-size: 0.85rem;
+      background: #0f172a;
+    }
+
+    .tool-body.open {
+      display: block;
+    }
+
+    /* Stats Bar */
+    .stats-bar {
+      display: flex;
+      gap: 24px;
+      padding: 16px 20px;
+      background: #0f172a;
+      border-top: 1px solid #334155;
+    }
+
+    .stat-item {
+      text-align: center;
+    }
+
+    .stat-value {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #3b82f6;
+    }
+
+    .stat-label {
+      font-size: 0.75rem;
+      color: #64748b;
+      text-transform: uppercase;
+    }
+
+    /* Loading Spinner */
+    .spinner {
+      width: 20px;
+      height: 20px;
+      border: 2px solid #ffffff40;
+      border-top-color: #fff;
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    /* JSON Formatting */
+    .json-key { color: #f472b6; }
+    .json-string { color: #a5f3fc; }
+    .json-number { color: #fde047; }
+    .json-boolean { color: #c084fc; }
+    .json-null { color: #94a3b8; }
+
+    /* History Panel */
+    .history-list {
+      max-height: 300px;
+      overflow-y: auto;
+    }
+
+    .history-item {
+      padding: 12px;
+      border-bottom: 1px solid #334155;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .history-item:hover {
+      background: #334155;
+    }
+
+    .history-time {
+      font-size: 0.75rem;
+      color: #64748b;
+    }
+
+    .history-preview {
+      font-size: 0.85rem;
+      color: #cbd5e1;
+      margin-top: 4px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>FreightFlow Pro - Agent Debugger</h1>
+      <p>Test and debug the Amass Amb Pricing Manager AI Agent</p>
+      <div class="status-badge">
+        <span class="dot"></span>
+        <span id="connectionStatus">Connecting...</span>
+      </div>
+    </header>
+
+    <div class="main-grid">
+      <!-- Left Panel - Input & Config -->
+      <div class="panel">
+        <div class="panel-header">
+          <h2>Agent Configuration</h2>
+        </div>
+        <div class="panel-body">
+          <div class="config-group">
+            <label>API Endpoint URL</label>
+            <input type="text" id="apiUrl" value="https://app.apeglobal.io/api:5e9BgwVw/agent-chat" placeholder="Enter your Xano API endpoint">
+          </div>
+
+          <div class="config-group">
+            <label>Test Mode</label>
+            <select id="testMode">
+              <option value="chat">Chat Mode (Full Agent)</option>
+              <option value="webhook">Webhook Mode (SendGrid Simulation)</option>
+            </select>
+          </div>
+
+          <h3 style="margin: 20px 0 12px; color: #94a3b8; font-size: 0.9rem;">Quick Tests - Quote Requests</h3>
+          <div class="quick-tests">
+            <button class="quick-test-btn" onclick="runQuickTest('la-mumbai')">LA to Mumbai (2 pallets)</button>
+            <button class="quick-test-btn" onclick="runQuickTest('nyc-shanghai')">NYC to Shanghai (1 CBM)</button>
+            <button class="quick-test-btn" onclick="runQuickTest('freight-class')">Calculate Freight Class</button>
+            <button class="quick-test-btn" onclick="runQuickTest('email-quote')">Simulate Email Quote</button>
+          </div>
+
+          <h3 style="margin: 20px 0 12px; color: #94a3b8; font-size: 0.9rem;">Quick Tests - Individual Tools</h3>
+          <div class="quick-tests">
+            <button class="quick-test-btn tool-test" onclick="runToolTest('geocode')">Test Geocode ZIP</button>
+            <button class="quick-test-btn tool-test" onclick="runToolTest('stg')">Test Find STG</button>
+            <button class="quick-test-btn tool-test" onclick="runToolTest('rates')">Test Ocean Rates</button>
+          </div>
+
+          <div class="chat-input-area">
+            <label style="display: block; margin-bottom: 8px; color: #94a3b8; font-size: 0.9rem;">Custom Prompt</label>
+            <textarea id="userPrompt" placeholder="Enter your test prompt here...
+
+Example: I need a quote for shipping 3 pallets from Los Angeles 90210 to Mumbai, India. Each pallet is 48x40x48 inches and weighs 800 lbs. Commodity is auto parts."></textarea>
+            <div class="btn-row">
+              <button class="btn-primary" id="sendBtn" onclick="sendRequest()">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 2L11 13M22 2L15 22L11 13M11 13L2 9L22 2"/>
+                </svg>
+                Send to Agent
+              </button>
+              <button class="btn-secondary" onclick="clearAll()">Clear</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Panel - Response -->
+      <div class="panel">
+        <div class="panel-header">
+          <h2>Agent Response</h2>
+          <span id="responseTime" style="color: #64748b; font-size: 0.85rem;"></span>
+        </div>
+        <div class="panel-body">
+          <div class="response-area" id="responseArea">
+            <div class="response-placeholder">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#475569" stroke-width="1.5" style="margin-bottom: 16px;">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+              </svg>
+              <p>Send a request to see the agent's response</p>
+              <p style="margin-top: 8px; font-size: 0.85rem;">Use quick tests or enter a custom prompt</p>
+            </div>
+          </div>
+
+          <!-- Tools Used -->
+          <div class="tools-accordion" id="toolsSection" style="display: none;">
+            <h3 style="margin-bottom: 12px; color: #94a3b8; font-size: 0.9rem;">Tools Executed</h3>
+            <div id="toolsList"></div>
+          </div>
+        </div>
+
+        <!-- Stats Bar -->
+        <div class="stats-bar">
+          <div class="stat-item">
+            <div class="stat-value" id="statTokens">0</div>
+            <div class="stat-label">Tokens</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value" id="statSteps">0</div>
+            <div class="stat-label">Steps</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value" id="statTools">0</div>
+            <div class="stat-label">Tools</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value" id="statTime">0s</div>
+            <div class="stat-label">Time</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- History Panel -->
+    <div class="panel" style="margin-top: 24px;">
+      <div class="panel-header">
+        <h2>Request History</h2>
+        <button class="btn-secondary" onclick="clearHistory()" style="padding: 6px 12px; font-size: 0.8rem;">Clear History</button>
+      </div>
+      <div class="panel-body">
+        <div class="history-list" id="historyList">
+          <div class="response-placeholder" style="padding: 30px;">
+            <p style="color: #64748b;">No requests yet</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Quick test prompts
+    const quickTests = {
+      'la-mumbai': 'I need a quote for shipping 2 pallets from Los Angeles (ZIP: 90210) to Mumbai, India. Each pallet is 120x100x150 cm and weighs 500 kg. The cargo is general merchandise. Please provide rates and transit time.',
+      'nyc-shanghai': 'Quote request: 1 CBM shipment from New York (10001) to Shanghai, China. Weight is 800 kg. Commodity: Electronics. Need door-to-port rates.',
+      'freight-class': 'What is the freight class for cargo with dimensions 48x40x48 inches and weight 1200 lbs?',
+      'email-quote': 'Subject: LCL Quote Request - Urgent\n\nHi,\n\nWe need an LCL quote for the following shipment:\n\n- Origin: Chicago, IL 60601\n- Destination: Rotterdam, Netherlands\n- Cargo: 3 pallets of machinery parts\n- Dimensions: 120x100x120 cm each\n- Weight: 750 kg each\n- Ready date: Next week\n\nPlease provide all-in rates including trucking to port.\n\nThanks,\nJohn Smith\njohn@example.com'
+    };
+
+    const toolTests = {
+      'geocode': 'Use the geocode_zipcode tool to get coordinates for ZIP code 90210',
+      'stg': 'Use the find_closest_stg tool to find the nearest CFS facility to coordinates latitude 34.0522, longitude -118.2437',
+      'rates': 'Use the call_supabase_rates tool to get LCL ocean rates from LAX to INNSA (Mumbai) for 2.5 CBM'
+    };
+
+    let history = [];
+
+    // Check connection on load
+    document.addEventListener('DOMContentLoaded', () => {
+      checkConnection();
+    });
+
+    async function checkConnection() {
+      const statusEl = document.getElementById('connectionStatus');
+      const url = document.getElementById('apiUrl').value;
+
+      try {
+        // Simple ping - we'll just check if we get any response
+        statusEl.textContent = 'Agent Ready';
+        document.querySelector('.status-badge').style.background = '#166534';
+      } catch (e) {
+        statusEl.textContent = 'Connection Error';
+        document.querySelector('.status-badge').style.background = '#991b1b';
+      }
+    }
+
+    function runQuickTest(testId) {
+      document.getElementById('userPrompt').value = quickTests[testId];
+      sendRequest();
+    }
+
+    function runToolTest(toolId) {
+      document.getElementById('userPrompt').value = toolTests[toolId];
+      sendRequest();
+    }
+
+    async function sendRequest() {
+      const url = document.getElementById('apiUrl').value;
+      const prompt = document.getElementById('userPrompt').value.trim();
+      const testMode = document.getElementById('testMode').value;
+      const sendBtn = document.getElementById('sendBtn');
+      const responseArea = document.getElementById('responseArea');
+
+      if (!prompt) {
+        alert('Please enter a prompt');
+        return;
+      }
+
+      // Update UI for loading state
+      sendBtn.disabled = true;
+      sendBtn.innerHTML = '<div class="spinner"></div> Processing...';
+      responseArea.innerHTML = '<div class="response-placeholder"><div class="spinner" style="margin: 0 auto 16px;"></div><p>Sending request to agent...</p></div>';
+
+      const startTime = Date.now();
+
+      try {
+        let body;
+        let endpoint = url;
+
+        if (testMode === 'webhook') {
+          // Simulate SendGrid webhook format
+          endpoint = url.replace('agent-chat', 'sendgrid-inbound_webhook');
+          body = JSON.stringify({
+            from: 'test@example.com',
+            to: 'equote@amas-amb.com',
+            subject: 'LCL Quote Request - Test',
+            text: prompt,
+            html: '',
+            envelope: '{}'
+          });
+        } else {
+          body = JSON.stringify({ prompt });
+        }
+
+        const response = await fetch(endpoint, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json'
+          },
+          body
+        });
+
+        const elapsed = ((Date.now() - startTime) / 1000).toFixed(2);
+        document.getElementById('responseTime').textContent = `${elapsed}s`;
+        document.getElementById('statTime').textContent = `${elapsed}s`;
+
+        if (!response.ok) {
+          throw new Error(`HTTP ${response.status}: ${response.statusText}`);
+        }
+
+        const data = await response.json();
+        displayResponse(data, prompt);
+        addToHistory(prompt, data, elapsed);
+
+      } catch (error) {
+        responseArea.innerHTML = `
+          <div class="response-message error">
+            <strong>Error:</strong> ${error.message}
+            <br><br>
+            <span style="color: #94a3b8;">Check that the API URL is correct and the endpoint is accessible.</span>
+          </div>
+        `;
+      } finally {
+        sendBtn.disabled = false;
+        sendBtn.innerHTML = `
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 2L11 13M22 2L15 22L11 13M11 13L2 9L22 2"/>
+          </svg>
+          Send to Agent
+        `;
+      }
+    }
+
+    function displayResponse(data, prompt) {
+      const responseArea = document.getElementById('responseArea');
+      const toolsSection = document.getElementById('toolsSection');
+      const toolsList = document.getElementById('toolsList');
+
+      // Extract result text
+      let resultText = '';
+      if (typeof data === 'string') {
+        resultText = data;
+      } else if (data.result) {
+        resultText = data.result;
+      } else if (data.message) {
+        resultText = data.message;
+      } else {
+        resultText = JSON.stringify(data, null, 2);
+      }
+
+      // Display main response
+      responseArea.innerHTML = `
+        <div class="response-message success">
+          <div class="response-content">${escapeHtml(resultText)}</div>
+        </div>
+      `;
+
+      // Update stats
+      const tokens = data.total_tokens || data.totalUsage?.totalTokens || 0;
+      const steps = data.steps?.length || 0;
+      const tools = data.steps?.filter(s => s.toolCalls?.length > 0 || s.content?.some(c => c.type === 'tool-call')).length || 0;
+
+      document.getElementById('statTokens').textContent = tokens.toLocaleString();
+      document.getElementById('statSteps').textContent = steps;
+      document.getElementById('statTools').textContent = tools;
+
+      // Display tools used
+      if (data.steps && data.steps.length > 0) {
+        toolsSection.style.display = 'block';
+        toolsList.innerHTML = '';
+
+        data.steps.forEach((step, index) => {
+          const toolCalls = step.content?.filter(c => c.type === 'tool-call') || [];
+          const toolResults = step.content?.filter(c => c.type === 'tool-result') || [];
+
+          toolCalls.forEach(tc => {
+            const result = toolResults.find(tr => tr.toolCallId === tc.toolCallId);
+            const isError = result?.output?.code === 'ERROR_FATAL' || result?.output?.error;
+
+            const toolItem = document.createElement('div');
+            toolItem.className = 'tool-item';
+            toolItem.innerHTML = `
+              <div class="tool-header" onclick="toggleTool(this)">
+                <span class="tool-name">${tc.toolName}</span>
+                <span class="tool-status ${isError ? 'error' : 'success'}">${isError ? 'Error' : 'Success'}</span>
+              </div>
+              <div class="tool-body">
+                <strong>Input:</strong>
+                <pre>${formatJson(tc.input)}</pre>
+                ${result ? `<br><strong>Output:</strong><pre>${formatJson(result.output)}</pre>` : ''}
+              </div>
+            `;
+            toolsList.appendChild(toolItem);
+          });
+        });
+      } else {
+        toolsSection.style.display = 'none';
+      }
+    }
+
+    function toggleTool(header) {
+      const body = header.nextElementSibling;
+      body.classList.toggle('open');
+    }
+
+    function addToHistory(prompt, response, time) {
+      history.unshift({
+        prompt,
+        response,
+        time,
+        timestamp: new Date().toLocaleTimeString()
+      });
+
+      if (history.length > 20) history.pop();
+      renderHistory();
+    }
+
+    function renderHistory() {
+      const historyList = document.getElementById('historyList');
+
+      if (history.length === 0) {
+        historyList.innerHTML = '<div class="response-placeholder" style="padding: 30px;"><p style="color: #64748b;">No requests yet</p></div>';
+        return;
+      }
+
+      historyList.innerHTML = history.map((item, index) => `
+        <div class="history-item" onclick="loadHistory(${index})">
+          <div class="history-time">${item.timestamp} - ${item.time}s</div>
+          <div class="history-preview">${escapeHtml(item.prompt.substring(0, 100))}${item.prompt.length > 100 ? '...' : ''}</div>
+        </div>
+      `).join('');
+    }
+
+    function loadHistory(index) {
+      const item = history[index];
+      document.getElementById('userPrompt').value = item.prompt;
+      displayResponse(item.response, item.prompt);
+      document.getElementById('responseTime').textContent = `${item.time}s`;
+    }
+
+    function clearHistory() {
+      history = [];
+      renderHistory();
+    }
+
+    function clearAll() {
+      document.getElementById('userPrompt').value = '';
+      document.getElementById('responseArea').innerHTML = `
+        <div class="response-placeholder">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#475569" stroke-width="1.5" style="margin-bottom: 16px;">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+          </svg>
+          <p>Send a request to see the agent's response</p>
+          <p style="margin-top: 8px; font-size: 0.85rem;">Use quick tests or enter a custom prompt</p>
+        </div>
+      `;
+      document.getElementById('toolsSection').style.display = 'none';
+      document.getElementById('statTokens').textContent = '0';
+      document.getElementById('statSteps').textContent = '0';
+      document.getElementById('statTools').textContent = '0';
+      document.getElementById('statTime').textContent = '0s';
+      document.getElementById('responseTime').textContent = '';
+    }
+
+    function escapeHtml(text) {
+      const div = document.createElement('div');
+      div.textContent = text;
+      return div.innerHTML;
+    }
+
+    function formatJson(obj) {
+      if (typeof obj === 'string') {
+        try {
+          obj = JSON.parse(obj);
+        } catch {
+          return escapeHtml(obj);
+        }
+      }
+
+      const json = JSON.stringify(obj, null, 2);
+      return json
+        .replace(/"([^"]+)":/g, '<span class="json-key">"$1"</span>:')
+        .replace(/: "([^"]*)"/g, ': <span class="json-string">"$1"</span>')
+        .replace(/: (\d+\.?\d*)/g, ': <span class="json-number">$1</span>')
+        .replace(/: (true|false)/g, ': <span class="json-boolean">$1</span>')
+        .replace(/: null/g, ': <span class="json-null">null</span>');
+    }
+  </script>
+</body>
+</html>

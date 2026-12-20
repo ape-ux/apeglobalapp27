@@ -1,0 +1,2662 @@
+[
+  {
+    "id": 0,
+    "path": "functions/12_determine_container_status.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/14_update_stg_location_latlng.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/15_generate_eid.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/16_stops.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/28_log_agent.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/40_lcl_parse_email_inquiry.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/41_lcl_prepare_tai_quote_request.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/43_quote_email_notification.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/44_sendgrid_basic_send.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/45_sendgrid_dynamic_send.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/49_lcl_prepare_amass_quote_request.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/50_log_inbound_email.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/5_determine_freight_class.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/6_validate_address.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/7_calculate_distance.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/admin/53_update_stg_coordinates.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/admin/parse_stg_facility_fees.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/admin/populate_stg_decimal_columns.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/admin/upsert_lax_facility_fees.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/analyze_freight_gemini.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/api/17_places.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/api/8_geocode_zipcode.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/api/9_calculate_distance.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/api_keys/54_validate.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/container_track/13_calculate_lfd.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/door_delivery/30_parse_email_inquiry.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/door_delivery/31_find_closest_stg.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/door_delivery/32_calculate_total_costs.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/door_delivery/33_calculate_ipi_costs.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/door_delivery/34_calculate_stg_terminal_fees.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/door_delivery/34_calculate_stg_terminal_fees_v2.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/echo/20_echo_create_shipment.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/echo/21_echo_get_shipment_status.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/echo/22_echo_get_tracking.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/echo/23_echo_get_documents.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/echo/24_echo_cancel_shipment.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/echo/25_echo_query_shipments.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/echo/29_echo_get_rates.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/estes_api/authenticate.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/getting_started_template/1_generate_magic_link.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/getting_started_template/2_create_event_log.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/getting_started_template/3_role_based_access_control.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/integrations/echo/19_get_quote.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/newton/book_tai_shipment.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/newton/calculate_door_delivery_quote.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/newton/find_nearest_cfs.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/newton/geocode_and_validate.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/newton/get_tai_trucking_quotes.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/newton/parse_email_with_fallback.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/newton/send_quote_email.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/newton/store_quote_record.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/optimize_route_claude.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/rates/18_create_user_generated.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/rates/27_call_supabase_rates.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/reference/4_get_options.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/seed/26_echo_accessorials.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/seed/seed_permissions.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/seed/seed_rbac.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/seed/seed_roles.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/stg/46_geocode_all_stg_locations.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/stg/47_geocode_stg_table.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/stg/47_process_geocoding_batch.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/stg/48_geocode_all_stg_tables.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/stg/calculate_free_time_status.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/stg/generate_stg_alerts.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/stg/process_container_lifecycle.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/sync_to_supabase.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/tasks/52_update_stg_coordinates.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/100_email_quote.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/101_api_usage_log.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/102_api_rate_limit.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/103_provider_credential.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/11_quote.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/12_quote_item.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/13_quote_result.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/14_shipment.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/15_shipment_item.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/16_shipment_accessorial.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/17_shipment_location.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/18_shipment_event.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/19_shipment_document.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/1_user.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/20_notification.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/21_carrier_rate.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/22_dbo_rate_quotes_user_generated_25_live_1765299245.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/23_accessorials.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/24_container_track.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/25_lfd_alert.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/26_stg_location.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/27_house_bill_number.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/28_rates_user_generated.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/29_rates_user_generated_shipment_id.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/2_account.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/30_tenant.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/31_role.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/32_permission.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/33_user_role.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/34_api_key.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/35_document.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/36_document_template.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/37_integration.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/38_workflow.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/39_workflow_run.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/3_event_log.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/40_task.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/41_app_user_old.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/42_app_user_profile.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/43_client.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/44_file.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/45_echo_credentials.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/46_rate_shop_log.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/47_subscription_plan.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/48_subscription.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/49_payment_method.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/4_conversation.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/50_billing_history.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/51_session.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/52_agent_user.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/53_agent_run.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/54_agent_step.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/55_agent_tool_call.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/56_agent.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/57_tql_token.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/58_webhook.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/59_chr_events.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/5_message.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/60_rate_agreements.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/61_export_lcl_ratesold.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/62_import_lcl_ratesold.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/63_api_log.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/63_origin_chargesold.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/64_address.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/64_destination_chargesold.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/65_ipi_ratesold.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/66_gateway_originsold.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/67_dg_ratesold.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/68_global_tariff_ratesold.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/69_import_lcl_rates.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/6_carrier.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/70_amass_lcl_import_charge.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/70_export_lcl_rates.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/71_ipi_rates.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/72_amass_api_key.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/72_gateway_origins.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/73_user.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/74_sync_status.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/75_route.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/76_shipment.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/77_model_performance.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/78_logistics_knowledge.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/79_conversation.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/79_stg_facility_fees.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/7_accessorial.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/80_analytic.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/81_carrier.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/82_ai_request.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/83_conversation_embedding.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/84_api_log.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/85_user_session.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/86_conversation_01.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/8_customer.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/97_shipping_location.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/9_customer_staff.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/agent_handoffs.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/agent_message.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/agent_sessions.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/agent_tasks.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/escalation_log.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/estes_auth_tokens.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/estes_pickup_requests.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/estes_rate_quotes.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/estes_shipments.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/stg_alert.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/stg_container_arrival.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/stg_milestone_event.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/stg_partner_locations.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tables/tenant_user.xs",
+    "status": "new",
+    "type": "table",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tasks/1_lfd_monitor.xs",
+    "status": "new",
+    "type": "task",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tasks/2_stg_lfd_monitor_einstein.xs",
+    "status": "new",
+    "type": "task",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tasks/daily_quote_summary.xs",
+    "status": "new",
+    "type": "task",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tasks/quote_monitor.xs",
+    "status": "new",
+    "type": "task",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tasks/sync_stg_containers.xs",
+    "status": "new",
+    "type": "task",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/10_parse_email_smart_shipping.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/11_api_geocode_zipcode.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/12_door_delivery_find_closest_stg.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/13_door_delivery_calculate_ipi_costs.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/14_door_delivery_calculate_stg_terminal_fees.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/15_full_options_list.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/17_process_email_agent.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/18_sync_accessorials.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/19_shipment_book_1.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/1_search_xano_docs.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/20_send_booking_notification.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/21_enstein.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/23_get_user_information.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/24_update_user_information.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/25_send_verification_code.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/26_change_subscription.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/27_search_documentation.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/28_create_support_ticket.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/2_shipping_get_rate_quotes.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/31_EFQ_MCP_SERVER.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/32_calculate_nmfc_freight_class.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/34_xano_get_freight_quote.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/35_options_accessorials.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/36_xano_book_shipment.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/37_tai_ratequote.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/39_parse_incoming_email_to_extract_shipment_details.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/3_get_rate_quote.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/40_prepare_tai_api_request_structure.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/47_stg_location.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/4_quuote_id_result.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/50_lcl_prepare_amass_quote_request.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/51_ltl_prepare_tai_quote_request.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/5_shipment_book.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/6_shipping_get_rate_quote.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/7_shipping_get_rate_quote_1.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/8_get_ltl_rates.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/calculate_ipi_costs.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/calculate_stg_terminal_fees.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/determine_freight_class.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/echo_get_rates.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/estes_get_document.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/estes_rate_quote.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/estes_track_shipment.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/invoke_agent.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/lcl_email_quote.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/lcl_parse_email_inquiry.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/log_agent.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/quote_email_notification.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/sendgrid_basic_send.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/seo_analyze_headings.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/seo_analyze_images.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/seo_analyze_links.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/seo_analyze_page_meta.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "tools/seo_generate_recommendations.xs",
+    "status": "new",
+    "type": "tool",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/admin/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/agent_history/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/agent_manager/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/ai/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/amass_rates/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/api_keys/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/app_0/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/arrival_tracking/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/auth/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/authentication/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/auth_0_oauth/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/broker_tms_v_1_api_group/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/broker_tms_v_2_api_group/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/carriers_courriers/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/chatbot/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/chat_bot/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/ch_robinson_api_group/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/customer_service_agent/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/database_crud/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/default/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/document/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/do_not_use/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/echo_global_logistics/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/einstein/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/estes_api/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/event_logs/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/external_ap_is/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/ex_freight_api_group/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/ex_freight_rating_api/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/freight/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/google_api_group/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/google_maps/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/http/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/id/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/maersk/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/maersk_schedules/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/mailgun/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/mcp_client/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/members_accounts/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/n_8_n/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/n_8_n_webhook/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/perplexity/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/prices/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/pricing_agent/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/products/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/rates/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/rates_2/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/rates_new/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/re_captcha_validation/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/sendgrid_inbound/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/sendgrid_validation/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/shipping_agent/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/shipping_api_group_rate_quoting_booking_and_tracking/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/shipping_locations/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/stgusa/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/stg_arrival_tracking_api_group/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/stg_availabilty/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/stg_guarantee_api_group/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/stg_operations/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/stg_usa_api_calls/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/stripe/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/stripe_checkout/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/test/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/teste/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/tql_api_v_1_group/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/tql_api_v_2_group/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/tql_quotes/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/tql_token/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/zapier/api_group.xs",
+    "status": "new",
+    "type": "api_group",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/admin/api_keys_GET.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/admin/api_keys_POST.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/admin/api_keys_{key_id}_revoke_POST.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/admin/billing_GET.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/admin/billing_invoices_GET.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/admin/kpis_GET.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/admin/roles_GET.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/admin/roles_POST.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/admin/roles_{role_id}_DELETE.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/admin/roles_{role_id}_PATCH.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/admin/tenants_GET.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/admin/users_GET.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/agent/lcl_email_quote_run.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/agent_manager/email_webhook_POST.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/agent_manager/process_request_POST.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/amass_rates/newton_full.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/amass_rates/newton_full_v4_5.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/amass_rates/newton_test.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/auth/265_auth_refresh_POST.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/auth/2_auth_signup_POST.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/auth/3_auth_me_GET.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/auth/4_auth_login_POST.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/authentication/login.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/authentication/signup.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/auth_0_oauth/153_oauth_auth_0_continue_GET.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/customer_service_agent/conversation_POST.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/default/141_auth_login_POST.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/default/142_auth_signup_POST.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/einstein/brain_POST.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/einstein/init_tables_POST.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/einstein/lfd_alerts_GET.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/einstein/sync_stg_POST.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/estes_api/amb_pickup_cancel_DELETE.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/estes_api/amb_pickup_update_PUT.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/http/377_send_message_POST.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/pricing_agent/conversation_POST.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/rates/154_rate_get_shipment_shipment_id_GET.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/rates/45_rate_fetch_rates_POST.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/rates_dynamic_air_and_lcl/155_rates_air_freight_GET.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/re_captcha_validation/139_recaptcha_validate_POST.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/sendgrid_validation/167_sendgrid_validate_POST.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/sendgrid_validation/agent_chat_POST.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/sendgrid_validation/inbound_POST.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/shipping_agent/conversation_POST.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/stg_arrival_tracking_api_group/acknowledge_alert_POST.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/stg_arrival_tracking_api_group/get_active_containers_GET.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/stg_arrival_tracking_api_group/get_alerts_GET.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/stg_arrival_tracking_api_group/get_container_details_GET.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/stg_arrival_tracking_api_group/get_dashboard_summary_GET.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/stg_operations/track_single_POST.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/stripe_checkout/134_sessions_POST.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/stripe_checkout/135_sessions_GET.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/stripe_checkout/136_sessions_id_GET.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/stripe_checkout/137_sessions_id_line_items_GET.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/stripe_checkout/138_webhooks_POST.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "apis/stripe_webhook_enhanced.xs",
+    "status": "new",
+    "type": "api_endpoint",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "agents/1_simple_google_agent.xs",
+    "status": "new",
+    "type": "agent",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "agents/3_freight_flow_agent.xs",
+    "status": "new",
+    "type": "agent",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "agents/6_customer_support_agent.xs",
+    "status": "new",
+    "type": "agent",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "agents/amass_amb_pricing_manager.xs",
+    "status": "new",
+    "type": "agent",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "agents/booking_agent.xs",
+    "status": "new",
+    "type": "agent",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "agents/customer_service_agent.xs",
+    "status": "new",
+    "type": "agent",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "agents/customer_service_agent_v2.xs",
+    "status": "new",
+    "type": "agent",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "agents/dispatch_agent.xs",
+    "status": "new",
+    "type": "agent",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "agents/email_parser_agent.xs",
+    "status": "new",
+    "type": "agent",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "agents/manager_agent.xs",
+    "status": "new",
+    "type": "agent",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "agents/pricing_agent.xs",
+    "status": "new",
+    "type": "agent",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "agents/pricing_agent_v2.xs",
+    "status": "new",
+    "type": "agent",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "agents/seo_agent.xs",
+    "status": "new",
+    "type": "agent",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "agents/shipping_agent.xs",
+    "status": "new",
+    "type": "agent",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "agents/triggers/2_sendgrid_inbound_webhook.xs",
+    "status": "new",
+    "type": "agent_trigger",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "mcp_servers/2_freigt_flow_ai.xs",
+    "status": "new",
+    "type": "mcp_server",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "mcp_servers/7_supabase.xs",
+    "status": "new",
+    "type": "mcp_server",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "mcp_servers/triggers/1_message.xs",
+    "status": "new",
+    "type": "mcp_server_trigger",
+    "staged": true
+  },
+  {
+    "id": 0,
+    "path": "functions/newton/find_closest_stg.xs",
+    "status": "new",
+    "type": "function",
+    "staged": true
+  }
+]

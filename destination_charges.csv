@@ -1,0 +1,423 @@
+destination,service,charge_name,currency,amount,min_amount,unit,remarks
+"Albuquerque,NM",Applicable for IPI shipments,L.O.T.,USD,0.04,45,LBS,Whichever is greater
+"Albuquerque,NM",Applicable for IPI shipments,L.O.T.,USD,11,45,CBM,Whichever is greater
+"Albuquerque,NM",Applicable for IPI shipments,Window Fee,USD,35,35,HBL,
+"Atlanta,GA",Applicable for IPI shipments,L.O.T.,USD,4.25,72.5,100LBS,Whichever is greater
+"Atlanta,GA",Applicable for IPI shipments,L.O.T.,USD,33,72.5,CBM,Whichever is greater
+"Atlanta,GA",Applicable for IPI shipments,Terminal Fuel Surcharge,USD,3,20,CBM/800LBS,Whichever is greater
+"Atlanta,GA",Applicable for IPI shipments,Terminal Fuel Surcharge,USD,0.38,20,100LBS,Whichever is greater
+"Atlanta,GA",Applicable for IPI shipments,Admin Fee,USD,25,25,HBL,
+"Atlanta,GA",Applicable for IPI shipments,Window Fee,USD,125,125,HBL,
+"Atlanta,GA",Applicable for IPI shipments,Labor & Transportation Fee,USD,8.5,,CBM/800LBS,Whichever is greater
+"Atlanta,GA",Applicable for IPI shipments,CFS Documentation Fee,USD,25,25,HBL,
+"Atlanta,GA",Standard,Pier Pass,USD,4,4,WM,
+"Atlanta,GA",Standard,Clean Truck Fee,USD,2,2,WM,
+"Atlanta,GA",Standard,Chassis Usage Charge,USD,5,5,WM,
+"Atlanta,GA",Standard,Chassis Split,USD,3,3,WM,
+"Atlanta,GA",Standard,L.O.T.,USD,5.5,50,100LBS,Whichever is greater
+"Atlanta,GA",Standard,L.O.T.,USD,22.5,50,CBM,Whichever is greater
+"Atlanta,GA",Standard,Terminal Fuel Surcharge,USD,4,20,CBM/800LBS,Whichever is greater
+"Atlanta,GA",Standard,DAD Fee,USD,25,25,HBL,
+"Atlanta,GA",Standard,Window Fee,USD,125,125,HBL,
+"Atlanta,GA",Standard,Labor & Transportation Fee,USD,8.5,8.5,CBM/800LBS,Whichever is greater
+"Atlanta,GA",Streamline Pricing,Chassis Usage Charge,USD,5,5,WM,
+"Atlanta,GA",Streamline Pricing,Streamline Pricing Handling Fee,USD,58,58,HBL,
+"Atlanta,GA",Streamline Pricing,Window Fee,USD,125,125,HBL,
+"Atlanta,GA",Streamline Pricing,Labor & Transportation Fee,USD,8.5,8.5,CBM/800LBS,Whichever is greater
+"Austin,TX",Applicable for IPI shipments,L.O.T.,USD,0.025,125,LBS,Whichever is greater
+"Austin,TX",Applicable for IPI shipments,L.O.T.,USD,10,125,CBM,Whichever is greater
+"Austin,TX",Applicable for IPI shipments,Terminal Handling Fee,USD,25,25,HBL,
+"Austin,TX",Applicable for IPI shipments,Admin Fee,USD,0.01,25,LBS,
+"Austin,TX",Applicable for IPI shipments,CFS Documentation Fee,USD,25,25,HBL,
+"Baltimore,MD",Applicable for IPI shipments,L.O.T.,USD,2.55,125,100LBS,
+"Baltimore,MD",Applicable for IPI shipments,Terminal Handling Fee,USD,35,35,HBL,
+"Baltimore,MD",Applicable for IPI shipments,Terminal Fuel Surcharge,USD,4,30,CBM,
+"Baltimore,MD",Applicable for IPI shipments,Window Fee,USD,90,90,HBL,
+"Baltimore,MD",Applicable for IPI shipments,CFS Documentation Fee,USD,40,40,HBL,
+"Birmingham,AL",Applicable for IPI shipments,L.O.T.,USD,3.5,60,100LBS,
+"Birmingham,AL",Applicable for IPI shipments,Window Fee,USD,90,90,HBL,
+"Birmingham,AL",Applicable for IPI shipments,CFS Documentation Fee,USD,25,25,HBL,
+"Boston,MA",Applicable for IPI shipments,L.O.T.,USD,4.15,110,100LBS,
+"Boston,MA",Applicable for IPI shipments,Terminal Handling Fee,USD,30,30,HBL,
+"Boston,MA",Applicable for IPI shipments,Terminal Fuel Surcharge,USD,35,35,HBL,
+"Boston,MA",Applicable for IPI shipments,Admin Fee,USD,40,40,HBL,
+"Boston,MA",Applicable for IPI shipments,Window Fee,USD,55,75,HBL,
+"Boston,MA",Applicable for IPI shipments,CFS Documentation Fee,USD,16.5,16.5,HBL,
+"Brownsville,TX",Applicable for IPI shipments,L.O.T.,USD,2.5,100,100LBS,Whichever is greater
+"Brownsville,TX",Applicable for IPI shipments,L.O.T.,USD,12.5,100,CBM,Whichever is greater
+"Brownsville,TX",Applicable for IPI shipments,DAD Fee,USD,35,35,HBL,
+"Brownsville,TX",Applicable for IPI shipments,Terminal Handling Fee,USD,90,90,HBL,
+"Brownsville,TX",Applicable for IPI shipments,Admin Fee,USD,10,10,HBL,
+"Brownsville,TX",Applicable for IPI shipments,CFS Documentation Fee,USD,35,35,HBL,
+"Brownsville,TX",Applicable for IPI shipments,IT Fee,USD,55,55,HBL,
+"Buffalo,NY",Applicable for IPI shipments,L.O.T.,USD,5,35,100LBS,
+"Buffalo,NY",Applicable for IPI shipments,Terminal Handling Fee,USD,45,45,HBL,
+"Chicago,IL",Applicable for IPI shipments,L.O.T.,USD,2.5,82.5,100LBS,Whichever is greater
+"Chicago,IL",Applicable for IPI shipments,L.O.T.,USD,14.5,82.5,CBM,Whichever is greater
+"Chicago,IL",Applicable for IPI shipments,Terminal Fuel Surcharge,USD,2,10,CBM/800LBS,Whichever is greater
+"Chicago,IL",Applicable for IPI shipments,Terminal Fuel Surcharge,USD,0.25,10,100LBS,Whichever is greater
+"Chicago,IL",Applicable for IPI shipments,Window Fee,USD,125,125,HBL,
+"Chicago,IL",Applicable for IPI shipments,Labor & Transportation Fee,USD,8.5,,CBM/800LBS,Whichever is greater
+"Chicago,IL",Standard,Chassis Usage Charge,USD,5,10,WM,
+"Chicago,IL",Standard,Chassis Split,USD,3,3,WM,
+"Chicago,IL",Standard,Chassis Flip,USD,4,4,WM,
+"Chicago,IL",Standard,EU Emissions Trading System Surcharge,USD,4,4,WM,
+"Chicago,IL",Standard,Environmental Fuel Fee,USD,3,3,WM,
+"Chicago,IL",Standard,Destination THC,USD,25,50,WM,
+"Chicago,IL",Standard,Stripping Fee,USD,12,25,WM,
+"Chicago,IL",Standard,L.O.T.,USD,3.75,75,100LBS,
+"Chicago,IL",Standard,L.O.T.,USD,18,75,CBM,Whichever is greater
+"Chicago,IL",Standard,Terminal Fuel Surcharge,USD,4,15,CBM/800LBS,Whichever is greater
+"Chicago,IL",Standard,CFS Documentation Fee,USD,25,25,HBL,
+"Chicago,IL",Standard,DAD Fee,USD,30,30,HBL,
+"Chicago,IL",Standard,Admin Fee,USD,45,45,HBL,
+"Chicago,IL",Standard,Window Fee,USD,155,155,HBL,
+"Chicago,IL",Standard,Labor & Transportation Fee,USD,11,11,CBM,
+"Chicago,IL",Standard,Shrink Wrap Fee,USD,6,6,Pallet,Applies to Loose Cargo
+"Chicago,IL",Streamline Pricing,Streamline Pricing Handling Fee,USD,58,58,HBL,
+"Chicago,IL",Streamline Pricing,Window Fee,USD,155,155,HBL,
+"Chicago,IL",Streamline Pricing,Labor & Transportation Fee,USD,11,11,CBM,
+"Chicago,IL",Streamline Pricing,Shrink Wrap Fee,USD,6,6,Pallet,Applies to Loose Cargo
+"Charleston,SC",Applicable for IPI shipments,L.O.T.,USD,4,92.5,100LBS,Whichever is greater
+"Charleston,SC",Applicable for IPI shipments,L.O.T.,USD,25,92.5,CBM/800LBS,Whichever is greater
+"Charleston,SC",Applicable for IPI shipments,Terminal Fuel Surcharge,USD,3,20,CBM/800LBS,Whichever is greater
+"Charleston,SC",Applicable for IPI shipments,Terminal Fuel Surcharge,USD,0.38,20,100LBS,Whichever is greater
+"Charleston,SC",Applicable for IPI shipments,Window Fee,USD,125,125,HBL,
+"Charleston,SC",Applicable for IPI shipments,Labor & Transportation Fee,USD,8.5,,CBM/800LBS,Whichever is greater
+"Charleston,SC",Applicable for IPI shipments,CFS Documentation Fee,USD,30,30,HBL,
+"Cincinnati,OH",Applicable for IPI shipments,L.O.T.,USD,2.75,50,100LBS,
+"Cincinnati,OH",Applicable for IPI shipments,Terminal Handling Fee,USD,25,25,HBL,
+"Cincinnati,OH",Applicable for IPI shipments,Admin Fee,USD,15,15,HBL,
+"Cincinnati,OH",Applicable for IPI shipments,Window Fee,USD,90,90,HBL,
+"Cleveland,OH",Applicable for IPI shipments,L.O.T.,USD,4,95,100LBS,Whichever is greater
+"Cleveland,OH",Applicable for IPI shipments,L.O.T.,USD,15,95,CBM/800LBS,Whichever is greater
+"Cleveland,OH",Applicable for IPI shipments,Window Fee,USD,90,90,HBL,
+"Cleveland,OH",Applicable for IPI shipments,CFS Documentation Fee,USD,35,35,HBL,
+"Columbus,OH",Applicable for IPI shipments,L.O.T.,USD,22,50,CBM/800LBS,Whichever is greater
+"Columbus,OH",Applicable for IPI shipments,Terminal Fuel Surcharge,USD,2.5,15,CBM/800LBS,Whichever is greater
+"Columbus,OH",Applicable for IPI shipments,Window Fee,USD,125,125,HBL,
+"Columbus,OH",Applicable for IPI shipments,Labor & Transportation Fee,USD,8.5,,CBM/800LBS,Whichever is greater
+"Columbus,OH",Applicable for IPI shipments,IT Fee,USD,60,60,HBL,
+"Charlotte,NC",Applicable for IPI shipments,L.O.T.,USD,3,30,100LBS,Whichever is greater
+"Charlotte,NC",Applicable for IPI shipments,L.O.T.,USD,20,30,CBM,Whichever is greater
+"Charlotte,NC",Applicable for IPI shipments,Terminal Fuel Surcharge,USD,5,5,HBL,
+"Charlotte,NC",Applicable for IPI shipments,Window Fee,USD,90,90,HBL,
+"Charlotte,NC",Applicable for IPI shipments,CFS Documentation Fee,USD,30,30,HBL,
+"Charlotte,NC",Applicable for IPI shipments,IT Fee,USD,35,35,HBL,
+"Chattanooga,TN",Applicable for IPI shipments,L.O.T.,USD,185,185,LBS,
+"Chattanooga,TN",Applicable for IPI shipments,Window Fee,USD,90,90,HBL,
+"Dallas,TX",Applicable for IPI shipments,L.O.T.,USD,2.5,117.5,100LBS,Whichever is greater
+"Dallas,TX",Applicable for IPI shipments,L.O.T.,USD,14,117.5,CBM/800LBS,Whichever is greater
+"Dallas,TX",Applicable for IPI shipments,Terminal Fuel Surcharge,USD,3,20,CBM/800LBS,Whichever is greater
+"Dallas,TX",Applicable for IPI shipments,Terminal Fuel Surcharge,USD,0.38,20,100LBS,
+"Dallas,TX",Applicable for IPI shipments,Window Fee,USD,125,125,HBL,
+"Dallas,TX",Applicable for IPI shipments,Labor & Transportation Fee,USD,8.5,,CBM/800LBS,Whichever is greater
+"Dayton,OH",Applicable for IPI shipments,L.O.T.,USD,0.02,50,LBS,Whichever is greater
+"Dayton,OH",Applicable for IPI shipments,Terminal Handling Fee,USD,50,50,HBL,
+"Dayton,OH",Applicable for IPI shipments,Admin Fee,USD,3,3,HBL,
+"Denver,CO",Applicable for IPI shipments,L.O.T.,USD,12,50,CBM,Whichever is greater
+"Denver,CO",Applicable for IPI shipments,L.O.T.,USD,0.035,50,LBS,Whichever is greater
+"Denver,CO",Applicable for IPI shipments,Terminal Handling Fee,USD,50,50,HBL,
+"Denver,CO",Applicable for IPI shipments,Window Fee,USD,100,100,HBL,
+"Denver,CO",Applicable for IPI shipments,CFS Documentation Fee,USD,50,50,HBL,
+"Des Moines,IA",Applicable for IPI shipments,L.O.T.,USD,2.75,50,100LBS,
+"Des Moines,IA",Applicable for IPI shipments,Window Fee,USD,90,90,HBL,
+"Des Moines,IA",Applicable for IPI shipments,IT Fee,USD,60,60,HBL,
+"Detroit,MI",Applicable for IPI shipments,L.O.T.,USD,2.5,60,100LBS,
+"Detroit,MI",Applicable for IPI shipments,L.O.T.,USD,10.25,60,CBM,
+"Detroit,MI",Applicable for IPI shipments,Window Fee,USD,90,90,HBL,
+"Detroit,MI",Applicable for IPI shipments,IT Fee,USD,20,20,HBL,
+"El Paso,TX",Applicable for IPI shipments,L.O.T.,USD,2.5,100,100LBS,Whichever is greater
+"El Paso,TX",Applicable for IPI shipments,L.O.T.,USD,12.5,100,CBM,Whichever is greater
+"El Paso,TX",Applicable for IPI shipments,DAD Fee,USD,35,35,HBL,
+"El Paso,TX",Applicable for IPI shipments,Terminal Handling Fee,USD,90,90,HBL,
+"El Paso,TX",Applicable for IPI shipments,Admin Fee,USD,10,10,HBL,
+"El Paso,TX",Applicable for IPI shipments,CFS Documentation Fee,USD,35,35,HBL,
+"Greensboro,NC",Applicable for IPI shipments,L.O.T.,USD,0.05,50,LBS,
+"Greensboro,NC",Applicable for IPI shipments,Terminal Fuel Surcharge,USD,85,85,HBL,
+"Grand Rapids,MI",Applicable for IPI shipments,L.O.T.,USD,10.5,80,CBM/800LBS,Whichever is greater
+"Grand Rapids,MI",Applicable for IPI shipments,Window Fee,USD,80,80,HBL,
+"Greenville,SC",Applicable for IPI shipments,L.O.T.,USD,0.07,80,LBS,
+"Greenville,SC",Applicable for IPI shipments,Window Fee,USD,80,80,HBL,
+"Hidalgo,TX",Applicable for IPI shipments,L.O.T.,USD,2.5,100,100LBS,Whichever is greater
+"Hidalgo,TX",Applicable for IPI shipments,L.O.T.,USD,12.5,100,CBM,Whichever is greater
+"Hidalgo,TX",Applicable for IPI shipments,DAD Fee,USD,35,35,HBL,
+"Hidalgo,TX",Applicable for IPI shipments,Terminal Handling Fee,USD,90,90,HBL,
+"Hidalgo,TX",Applicable for IPI shipments,Admin Fee,USD,10,10,HBL,
+"Hidalgo,TX",Applicable for IPI shipments,CFS Documentation Fee,USD,35,35,HBL,
+"Hidalgo,TX",Applicable for IPI shipments,IT Fee,USD,115,115,HBL,
+"Houston,TX",Applicable for IPI shipments,L.O.T.,USD,2.5,117.5,100LBS,Whichever is greater
+"Houston,TX",Applicable for IPI shipments,L.O.T.,USD,14,117.5,CBM,Whichever is greater
+"Houston,TX",Applicable for IPI shipments,Terminal Fuel Surcharge,USD,3,20,CBM/800LBS,Whichever is greater
+"Houston,TX",Applicable for IPI shipments,Terminal Fuel Surcharge,USD,0.38,20,100LBS,Whichever is greater
+"Houston,TX",Applicable for IPI shipments,Window Fee,USD,125,125,HBL,
+"Houston,TX",Applicable for IPI shipments,Labor & Transportation Fee,USD,8.5,,CBM/800LBS,Whichever is greater
+"Houston,TX",Standard,Chassis Usage Charge,USD,5,5,WM,
+"Houston,TX",Standard,Chassis Split,USD,3,3,WM,
+"Houston,TX",Standard,L.O.T.,USD,4.95,105,100LBS,Whichever is greater
+"Houston,TX",Standard,L.O.T.,USD,20,105,CBM,Whichever is greater
+"Houston,TX",Standard,Terminal Fuel Surcharge,USD,4,35,CBM/800LBS,Whichever is greater
+"Houston,TX",Standard,Window Fee,USD,125,125,HBL,
+"Houston,TX",Standard,Labor & Transportation Fee,USD,8.5,8.5,CBM/800LBS,Whichever is greater
+"Houston,TX",Streamline Pricing,Chassis Usage Charge,USD,5,5,WM,
+"Houston,TX",Streamline Pricing,Chassis Split,USD,3,3,WM,
+"Houston,TX",Streamline Pricing,Streamline Pricing Handling Fee,USD,58,58,HBL,
+"Houston,TX",Streamline Pricing,Window Fee,USD,125,125,HBL,
+"Houston,TX",Streamline Pricing,Labor & Transportation Fee,USD,8.5,8.5,CBM/800LBS,Whichever is greater
+"Huntsville,AL",Applicable for IPI shipments,L.O.T.,USD,4.25,72.5,100LBS,Whichever is greater
+"Huntsville,AL",Applicable for IPI shipments,L.O.T.,USD,33,72.5,CBM,Whichever is greater
+"Huntsville,AL",Applicable for IPI shipments,Terminal Fuel Surcharge,USD,3,20,CBM/800LBS,Whichever is greater
+"Huntsville,AL",Applicable for IPI shipments,Terminal Fuel Surcharge,USD,0.38,20,100LBS,Whichever is greater
+"Huntsville,AL",Applicable for IPI shipments,Window Fee,USD,25,25,HBL,
+"Huntsville,AL",Applicable for IPI shipments,CFS Documentation Fee,USD,25,25,HBL,
+"Huntsville,AL",Applicable for IPI shipments,Labor & Transportation Fee,USD,8.5,,CBM/800LBS,Whichever is greater
+"Indianapolis,IN",Applicable for IPI shipments,L.O.T.,USD,2.75,50,100LBS,
+"Indianapolis,IN",Applicable for IPI shipments,Window Fee,USD,90,90,HBL,
+"Indianapolis,IN",Applicable for IPI shipments,IT Fee,USD,60,60,HBL,
+"Jacksonville,FL",Applicable for IPI shipments,L.O.T.,USD,125,125,HBL,
+"Jacksonville,FL",Applicable for IPI shipments,Terminal Handling Fee,USD,0.05,50,LBS,
+"Jacksonville,FL",Applicable for IPI shipments,Window Fee,USD,65,65,HBL,
+"Jacksonville,FL",Applicable for IPI shipments,CFS Documentation Fee,USD,25,25,HBL,
+"Kansas City,MO",Applicable for IPI shipments,L.O.T.,USD,2.5,85,100LBS,
+"Kansas City,MO",Applicable for IPI shipments,Window Fee,USD,90,90,HBL,
+"Knoxville,TN",Applicable for IPI shipments,L.O.T.,USD,3,60,100LBS,
+"Knoxville,TN",Applicable for IPI shipments,Terminal Handling Fee,USD,75,75,HBL,
+"Knoxville,TN",Applicable for IPI shipments,Window Fee,USD,90,90,HBL,
+"Laredo,TX",Applicable for IPI shipments,L.O.T.,USD,2.5,100,100LBS,Whichever is greater
+"Laredo,TX",Applicable for IPI shipments,L.O.T.,USD,12.5,100,CBM,Whichever is greater
+"Laredo,TX",Applicable for IPI shipments,DAD Fee,USD,35,35,HBL,
+"Laredo,TX",Applicable for IPI shipments,Terminal Handling Fee,USD,90,90,HBL,
+"Laredo,TX",Applicable for IPI shipments,Admin Fee,USD,10,10,HBL,
+"Laredo,TX",Applicable for IPI shipments,CFS Documentation Fee,USD,35,35,HBL,
+"Las Vegas,NV",Applicable for IPI shipments,L.O.T.,USD,19,175,CBM,NOT TO EXCEED 800 LBS PER CBM
+"Las Vegas,NV",Applicable for IPI shipments,Window Fee,USD,125,125,HBL,
+"Little Rock,AR",Applicable for IPI shipments,L.O.T.,USD,0.025,50,LBS,
+"Little Rock,AR",Applicable for IPI shipments,Forklift Fee,USD,0.025,25,LBS,
+"Los Angeles,CA",Standard,Pier Pass,USD,4,4,WM,
+"Los Angeles,CA",Standard,Clean Truck Fee,USD,2,2,WM,
+"Los Angeles,CA",Standard,Chassis Usage Charge,USD,5,5,WM,
+"Los Angeles,CA",Standard,Chassis Split,USD,3,3,WM,
+"Los Angeles,CA",Standard,Stripping Fee,USD,12,25,WM,
+"Los Angeles,CA",Standard,DDC,USD,31,31,WM,
+"Los Angeles,CA",Standard,L.O.T.,USD,6,60,CBM,Whichever is greater
+"Los Angeles,CA",Standard,L.O.T.,USD,0.75,60,100LBS,Whichever is greater
+"Los Angeles,CA",Standard,Terminal Fuel Surcharge,USD,3,20,CBM/800LBS,Whichever is greater
+"Los Angeles,CA",Standard,Terminal Fuel Surcharge,USD,0.38,20,100LBS,Whichever is greater
+"Los Angeles,CA",Standard,CFS Documentation Fee,USD,10,10,HBL,
+"Los Angeles,CA",Standard,Window Fee,USD,125,125,HBL,
+"Los Angeles,CA",Standard,Labor & Transportation Fee,USD,13,13,CBM/800LBS,Whichever is greater
+"Louisville,KY",Applicable for IPI shipments,L.O.T.,USD,2.75,50,100LBS,
+"Louisville,KY",Applicable for IPI shipments,Window Fee,USD,90,90,HBL,
+"Louisville,KY",Applicable for IPI shipments,IT Fee,USD,60,60,HBL,
+"Memphis,TN",Applicable for IPI shipments,L.O.T.,USD,2.75,190,100LBS,MAX IN/OUT $2.75%  X WEIGHT + $115.00
+"Memphis,TN",Applicable for IPI shipments,Window Fee,USD,90,90,HBL,
+"Memphis,TN",Applicable for IPI shipments,CFS Documentation Fee,USD,25,25,HBL,
+"Memphis,TN",Applicable for IPI shipments,IT Fee,USD,25,25,HBL,
+"Miami,FL",Applicable for IPI shipments,L.O.T.,USD,5,127.5,100LBS,Whichever is greater
+"Miami,FL",Applicable for IPI shipments,L.O.T.,USD,30,127.5,CBM,Whichever is greater
+"Miami,FL",Applicable for IPI shipments,Terminal Fuel Surcharge,USD,3,20,CBM/800LBS,Whichever is greater
+"Miami,FL",Applicable for IPI shipments,Terminal Fuel Surcharge,USD,0.38,20,100LBS,Whichever is greater
+"Miami,FL",Applicable for IPI shipments,Window Fee,USD,125,125,HBL,
+"Miami,FL",Applicable for IPI shipments,Labor & Transportation Fee,USD,8.5,,CBM/800LBS,Whichever is greater
+"Miami,FL",Applicable for IPI shipments,CFS Documentation Fee,USD,25,25,HBL,
+"Miami,FL",Standard,Chassis Usage Charge,USD,5,5,WM,
+"Miami,FL",Standard,Chassis Split,USD,3,3,WM,
+"Miami,FL",Standard,L.O.T.,USD,4,100,100LBS,Whichever is greater
+"Miami,FL",Standard,L.O.T.,USD,10,100,CBM,Whichever is greater
+"Miami,FL",Standard,Terminal Fuel Surcharge,USD,5,10,CBM/800LBS,Whichever is greater
+"Miami,FL",Standard,CFS Documentation Fee,USD,35,35,HBL,
+"Miami,FL",Standard,Window Fee,USD,155,155,HBL,
+"Miami,FL",Standard,Trucking Surcharge,USD,5,5,WM,
+"Miami,FL",Streamline Pricing,Chassis Usage Charge,USD,5,5,WM,
+"Miami,FL",Streamline Pricing,Streamline Pricing Handling Fee,USD,58,58,HBL,
+"Miami,FL",Streamline Pricing,Window Fee,USD,155,155,HBL,
+"Miami,FL",Streamline Pricing,Trucking Surcharge,USD,5,5,WM,
+"Milwaukee,WI",Applicable for IPI shipments,L.O.T.,USD,2.75,82.5,100LBS,
+"Milwaukee,WI",Applicable for IPI shipments,Admin Fee,USD,40,40,HBL,
+"Milwaukee,WI",Applicable for IPI shipments,Window Fee,USD,40,40,HBL,
+"Milwaukee,WI",Applicable for IPI shipments,IT Fee,USD,20,20,HBL,
+"Minneapolis,MN",Applicable for IPI shipments,L.O.T.,USD,2,45,100LBS,Whichever is greater
+"Minneapolis,MN",Applicable for IPI shipments,L.O.T.,USD,9.5,45,CBM,Whichever is greater
+"Minneapolis,MN",Applicable for IPI shipments,Window Fee,USD,55,55,HBL,
+"Minneapolis,MN",Applicable for IPI shipments,CFS Documentation Fee,USD,25,25,HBL,
+"Minneapolis,MN",Applicable for IPI shipments,IT Fee,USD,25,25,HBL,
+"Mobile,AL",Applicable for IPI shipments,L.O.T.,USD,3.5,60,100LBS,
+"Mobile,AL",Applicable for IPI shipments,Window Fee,USD,90,90,HBL,
+"Mobile,AL",Applicable for IPI shipments,CFS Documentation Fee,USD,25,25,HBL,
+"Nashville,TN",Applicable for IPI shipments,L.O.T.,USD,2.75,75,100LBS,
+"Nashville,TN",Applicable for IPI shipments,Window Fee,USD,90,90,HBL,
+"Nashville,TN",Applicable for IPI shipments,CFS Documentation Fee,USD,25,25,HBL,
+"Nashville,TN",Applicable for IPI shipments,IT Fee,USD,25,25,HBL,
+"New Orleans,LA",Applicable for IPI shipments,L.O.T.,USD,2.5,95,100LBS,Whichever is greater
+"New Orleans,LA",Applicable for IPI shipments,L.O.T.,USD,12,95,CBM,Whichever is greater
+"New Orleans,LA",Applicable for IPI shipments,CFS Congestion Surcharge,USD,20,20,HBL,
+"New Orleans,LA",Applicable for IPI shipments,Terminal Handling Fee,USD,75,75,HBL,
+"New Orleans,LA",Applicable for IPI shipments,Terminal Fuel Surcharge,USD,2.25,10,CBM,
+"Nogales,AZ",Applicable for IPI shipments,L.O.T.,USD,19,175,CBM/800LBS,NOT TO EXCEED 800 LBS PER CBM
+"Nogales,AZ",Applicable for IPI shipments,Window Fee,USD,125,125,HBL,
+"Norfolk,VA",Applicable for IPI shipments,L.O.T.,USD,4,135,100LBS,Whichever is greater
+"Norfolk,VA",Applicable for IPI shipments,L.O.T.,USD,20,135,CBM,Whichever is greater
+"Norfolk,VA",Applicable for IPI shipments,Terminal Fuel Surcharge,USD,25,25,HBL,
+"Norfolk,VA",Applicable for IPI shipments,Window Fee,USD,90,90,HBL,
+"Norfolk,VA",Applicable for IPI shipments,CFS Documentation Fee,USD,45,45,HBL,
+"New York,NY",Standard,Chassis Usage Charge,USD,5,5,WM,
+"New York,NY",Standard,Chassis Split,USD,3,3,WM,
+"New York,NY",Standard,Bridge Toll,USD,2,2,WM,When Applicable
+"New York,NY",Standard,EU Emissions Trading System Surcharge,USD,4,4,WM,
+"New York,NY",Standard,Environmental Fuel Fee,USD,3,3,WM,
+"New York,NY",Standard,Destination THC,USD,25,50,WM,
+"New York,NY",Standard,Stripping Fee,USD,12,25,WM,
+"New York,NY",Standard,DDC,USD,28.1,28.1,WM,
+"New York,NY",Standard,L.O.T.,USD,5.02,97,100LBS,"Applies to cargo 25,000 LBS or less"
+"New York,NY",Standard,L.O.T.,USD,2.69,,100LBS,"Applies to cargo over 25,000 LBS"
+"New York,NY",Standard,L.O.T.,USD,20,200,Pallet,Applies to palletized cargo
+"New York,NY",Standard,CFS Documentation Fee,USD,25,25,HBL,
+"New York,NY",Standard,DAD Fee,USD,35,35,HBL,
+"New York,NY",Standard,Insurance Fee,USD,20,20,HBL,
+"New York,NY",Standard,B/L Fee,USD,20,20,HBL,
+"New York,NY",Standard,Terminal Fuel Surcharge,USD,6,22,WM,
+"New York,NY",Standard,CFS Chassis Fee,USD,6,20,WM,
+"New York,NY",Standard,Window Fee,USD,125,125,HBL,
+"New York,NY",Standard,Labor & Transportation Fee,USD,11,11,CBM/800LBS,Whichever is greater
+"New York,NY",Standard,Shrink Wrap Pallet Fee,USD,20,20,Pallet,If required
+"New York,NY",Applicable for IPI shipments,DDC,USD,28.1,28.1,WM,
+"New York,NY",Streamline Pricing,DDC,USD,28.1,28.1,WM,
+"New York,NY",Streamline Pricing,Streamline Pricing Handling Fee,USD,58,58,HBL,
+"New York,NY",Streamline Pricing,Window Fee,USD,125,125,HBL,
+"New York,NY",Streamline Pricing,Labor & Transportation Fee,USD,11,,CBM/800LBS,Whichever is greater
+"Oklahoma City,OK",Applicable for IPI shipments,L.O.T.,USD,3,70,100LBS,Whichever is greater
+"Oklahoma City,OK",Applicable for IPI shipments,L.O.T.,USD,15,70,CBM,Whichever is greater
+"Oklahoma City,OK",Applicable for IPI shipments,CFS Documentation Fee,USD,35,35,HBL,
+"Oklahoma City,OK",Applicable for IPI shipments,IT Fee,USD,35,35,HBL,
+"Omaha,NE",Applicable for IPI shipments,L.O.T.,USD,3,125,100LBS,Whichever is greater
+"Omaha,NE",Applicable for IPI shipments,L.O.T.,USD,17,125,CBM,Whichever is greater
+"Omaha,NE",Applicable for IPI shipments,Admin Fee,USD,45,45,HBL,
+"Orlando,FL",Applicable for IPI shipments,L.O.T.,USD,4.5,60,100LBS,
+"Orlando,FL",Applicable for IPI shipments,Window Fee,USD,90,90,HBL,
+"Orlando,FL",Applicable for IPI shipments,CFS Documentation Fee,USD,60,60,HBL,
+"Philadelphia,PA",Applicable for IPI shipments,L.O.T.,USD,3.75,160,100LBS,
+"Philadelphia,PA",Applicable for IPI shipments,Terminal Fuel Surcharge,USD,25,25,HBL,
+"Philadelphia,PA",Applicable for IPI shipments,Window Fee,USD,90,90,HBL,
+"Philadelphia,PA",Applicable for IPI shipments,CFS Documentation Fee,USD,35,35,HBL,
+"Phoenix,AZ",Applicable for IPI shipments,L.O.T.,USD,19,175,CBM/800LBS,NOT TO EXCEED 800 LBS PER CBM
+"Phoenix,AZ",Applicable for IPI shipments,Window Fee,USD,125,125,HBL,
+"Pittsburgh,PA",Applicable for IPI shipments,L.O.T.,USD,0.016,20,LBS,
+"Pittsburgh,PA",Applicable for IPI shipments,Forklift Fee,USD,0.02,20,CBM/800LBS,
+"Pittsburgh,PA",Applicable for IPI shipments,Terminal Handling Fee,USD,50,50,HBL,
+"Pittsburgh,PA",Applicable for IPI shipments,Window Fee,USD,55,55,HBL,
+"Pittsburgh,PA",Applicable for IPI shipments,IT Fee,USD,35,35,HBL,
+"Portland,OR",Applicable for IPI shipments,L.O.T.,USD,1,100,100LBS,Whichever is greater
+"Portland,OR",Applicable for IPI shipments,L.O.T.,USD,8,100,CBM,Whichever is greater
+"Portland,OR",Applicable for IPI shipments,Terminal Fuel Surcharge,USD,2,10,CBM/800LBS,Whichever is greater
+"Portland,OR",Applicable for IPI shipments,Terminal Fuel Surcharge,USD,0.25,10,100LBS,Whichever is greater
+"Portland,OR",Applicable for IPI shipments,Window Fee,USD,125,125,HBL,
+"Portland,OR",Applicable for IPI shipments,Labor & Transportation Fee,USD,8.5,,CBM/800LBS,
+"Raleigh,NC",Applicable for IPI shipments,L.O.T.,USD,0.05,60,LBS,WHICHEVER IS GREATER BASED ON CHARGEABLE WEIGHT
+"Raleigh,NC",Applicable for IPI shipments,IT Fee,USD,75,75,HBL,
+"Raleigh,NC",Applicable for IPI shipments,Window Fee,USD,50,50,HBL,
+"Richmond,VA",Applicable for IPI shipments,L.O.T.,USD,0.03,100,LBS,Whichever is greater
+"Richmond,VA",Applicable for IPI shipments,L.O.T.,USD,0.3,100,CFT,Whichever is greater
+"Richmond,VA",Applicable for IPI shipments,Admin Fee,USD,50,50,HBL,
+"Richmond,VA",Applicable for IPI shipments,CFS Documentation Fee,USD,35,35,HBL,
+"Rochester,NY",Applicable for IPI shipments,L.O.T.,USD,5,35,100LBS,
+"Rochester,NY",Applicable for IPI shipments,Admin Fee,USD,45,45,HBL,
+"Rochester,NY",Applicable for IPI shipments,CFS Documentation Fee,USD,35,35,HBL,
+"Rochester,NY",Applicable for IPI shipments,IT Fee,USD,35,35,HBL,
+"Salt Lake City,UT",Applicable for IPI shipments,L.O.T.,USD,0.035,50,LBS,Whichever is greater
+"Salt Lake City,UT",Applicable for IPI shipments,L.O.T.,USD,12,50,CBM,Whichever is greater
+"Salt Lake City,UT",Applicable for IPI shipments,Terminal Handling Fee,USD,50,50,HBL,
+"Salt Lake City,UT",Applicable for IPI shipments,Window Fee,USD,100,100,HBL,
+"Salt Lake City,UT",Applicable for IPI shipments,CFS Documentation Fee,USD,50,50,HBL,
+"San Antonio,TX",Applicable for IPI shipments,L.O.T.,USD,2.5,100,100LBS,Whichever is greater
+"San Antonio,TX",Applicable for IPI shipments,L.O.T.,USD,12.5,100,CBM,Whichever is greater
+"San Antonio,TX",Applicable for IPI shipments,Terminal Handling Fee,USD,90,90,HBL,
+"San Antonio,TX",Applicable for IPI shipments,Admin Fee,USD,10,10,HBL,
+"San Antonio,TX",Applicable for IPI shipments,CFS Documentation Fee,USD,35,35,HBL,
+"San Diego,CA",Applicable for IPI shipments,L.O.T.,USD,19,175,CBM,NOT TO EXCEED 800 LBS PER CBM
+"San Diego,CA",Applicable for IPI shipments,Window Fee,USD,125,125,HBL,
+"San Francisco,CA",Applicable for IPI shipments,L.O.T.,USD,1.25,47.5,100LBS,Whichever is greater
+"San Francisco,CA",Applicable for IPI shipments,L.O.T.,USD,10,47.5,CBM,Whichever is greater
+"San Francisco,CA",Applicable for IPI shipments,Forklift Fee,USD,1,47.5,100LBS,Whichever is greater
+"San Francisco,CA",Applicable for IPI shipments,Forklift Fee,USD,8,47.5,CBM,Whichever is greater
+"San Francisco,CA",Applicable for IPI shipments,Terminal Fuel Surcharge,USD,3,20,CBM,Whichever is greater
+"San Francisco,CA",Applicable for IPI shipments,Terminal Fuel Surcharge,USD,0.38,20,100LBS,Whichever is greater
+"San Francisco,CA",Applicable for IPI shipments,Window Fee,USD,125,125,HBL,
+"San Francisco,CA",Applicable for IPI shipments,Labor & Transportation Fee,USD,8.5,,CBM/800LBS,Whichever is greater
+"San Francisco,CA",Applicable for IPI shipments,CFS Documentation Fee,USD,5,5,HBL,
+"San Francisco,CA",Standard,Chassis Usage Charge,USD,5,5,WM,
+"San Francisco,CA",Standard,Chassis Split,USD,3,3,WM,
+"San Francisco,CA",Standard,Forklift Fee,USD,35,,LBS,
+"San Francisco,CA",Standard,Forklift Fee,USD,45,,LBS,
+"San Francisco,CA",Standard,Forklift Fee,USD,60,,LBS,
+"San Francisco,CA",Standard,Forklift Fee,USD,100,,LBS,
+"San Francisco,CA",Standard,Forklift Fee,USD,125,,LBS,
+"San Francisco,CA",Standard,Forklift Fee,USD,150,,LBS,
+"San Francisco,CA",Standard,Forklift Fee,USD,350,,LBS,
+"San Francisco,CA",Standard,Terminal Fuel Surcharge,USD,4,20,CBM/800LBS,Whichever is greater
+"San Francisco,CA",Standard,CFS Documentation Fee,USD,45,45,HBL,
+"San Francisco,CA",Standard,Shrink Wrap Pallet Fee,USD,20,20,Pallet,
+"San Francisco,CA",Standard,CFS Congestion Surcharge,,,,,"At cost, if any"
+"San Francisco,CA",Standard,Window Fee,USD,155,155,HBL,
+"San Francisco,CA",Streamline Pricing,Streamline Pricing Handling Fee,USD,58,58,HBL,
+"San Francisco,CA",Streamline Pricing,Window Fee,USD,155,155,HBL,
+"San Francisco,CA",Streamline Pricing,CFS Congestion Surcharge,,,,,"At cost, if any"
+"Savannah,GA",Applicable for IPI shipments,L.O.T.,USD,5.25,245,100LBS,Whichever is greater
+"Savannah,GA",Applicable for IPI shipments,L.O.T.,USD,31,245,CBM,Whichever is greater
+"Savannah,GA",Applicable for IPI shipments,Terminal Fuel Surcharge,USD,2,10,CBM/800LBS,
+"Savannah,GA",Applicable for IPI shipments,Terminal Fuel Surcharge,USD,0.25,10,100LBS,
+"Savannah,GA",Applicable for IPI shipments,Window Fee,USD,125,125,HBL,
+"Savannah,GA",Applicable for IPI shipments,CFS Documentation Fee,USD,8.5,8.5,HBL,
+"Savannah,GA",Applicable for IPI shipments,Labor & Transportation Fee,USD,8.5,,CBM/800LBS,
+"Seattle,WA",Applicable for IPI shipments,L.O.T.,USD,1,100,100LBS,Whichever is greater
+"Seattle,WA",Applicable for IPI shipments,L.O.T.,USD,8,100,CBM,Whichever is greater
+"Seattle,WA",Applicable for IPI shipments,Terminal Fuel Surcharge,USD,2,10,CBM/800LBS,Whichever is greater
+"Seattle,WA",Applicable for IPI shipments,Terminal Fuel Surcharge,USD,0.25,10,100LBS,Whichever is greater
+"Seattle,WA",Applicable for IPI shipments,Window Fee,USD,125,125,HBL,
+"Seattle,WA",Applicable for IPI shipments,Labor & Transportation Fee,USD,8.5,,CBM/800LBS,Whichever is greater
+"Seattle,WA",Standard,Chassis Usage Charge,USD,5,5,WM,
+"Seattle,WA",Standard,Chassis Split,USD,3,3,WM,
+"Seattle,WA",Standard,L.O.T.,USD,8,8,WM,
+"Seattle,WA",Standard,Forklift Fee,USD,79,,CBM,
+"Seattle,WA",Standard,Forklift Fee,USD,89,,CBM,
+"Seattle,WA",Standard,Forklift Fee,USD,99,,CBM,
+"Seattle,WA",Standard,Forklift Fee,USD,7,,CBM,
+"Seattle,WA",Standard,Forklift Fee,USD,79,,LBS,
+"Seattle,WA",Standard,Forklift Fee,USD,89,,LBS,
+"Seattle,WA",Standard,Forklift Fee,USD,99,,LBS,
+"Seattle,WA",Standard,Forklift Fee,USD,109,,LBS,
+"Seattle,WA",Standard,Forklift Fee,USD,119,,LBS,
+"Seattle,WA",Standard,Forklift Fee,USD,129,,LBS,
+"Seattle,WA",Standard,Forklift Fee,USD,139,,LBS,
+"Seattle,WA",Standard,Terminal Fuel Surcharge,USD,4,20,CBM/800LBS,Whichever is greater
+"Seattle,WA",Standard,Window Fee,USD,125,125,HBL,
+"Seattle,WA",Standard,Labor & Transportation Fee,USD,8.5,,CBM/800LBS,Whichever is greater
+"Seattle,WA",Standard,Wage Adjustement Fee,USD,8,8,HBL,
+"Seattle,WA",Standard,CFS Congestion Surcharge,USD,7.5,7.5,WM,
+"Shreveport,LA",Applicable for IPI shipments,L.O.T.,USD,15,75,Pallet,
+"Springfield,MO",Applicable for IPI shipments,L.O.T.,USD,0.05,60,LBS,
+"Springfield,MO",Applicable for IPI shipments,CFS Documentation Fee,USD,35,35,HBL,
+"Springfield,MO",Applicable for IPI shipments,IT Fee,USD,65,65,HBL,
+"St. Louis,MO",Applicable for IPI shipments,L.O.T.,USD,2.25,50,100LBS,Whichever is greater
+"St. Louis,MO",Applicable for IPI shipments,L.O.T.,USD,13.5,50,CBM/800LBS,Whichever is greater
+"St. Louis,MO",Applicable for IPI shipments,Window Fee,USD,40,40,HBL,
+"St. Louis,MO",Applicable for IPI shipments,IT Fee,USD,20,20,HBL,
+"Tampa,FL",Applicable for IPI shipments,L.O.T.,USD,4.5,60,100LBS,
+"Tampa,FL",Applicable for IPI shipments,Window Fee,USD,90,90,HBL,
+"Tampa,FL",Applicable for IPI shipments,CFS Documentation Fee,USD,60,60,HBL,
+"Toledo,OH",Applicable for IPI shipments,L.O.T.,USD,1.3,25,100LBS,
+"Toledo,OH",Applicable for IPI shipments,Terminal Handling Fee,USD,35,35,HBL,
+"Toledo,OH",Applicable for IPI shipments,Window Fee,USD,55,55,HBL,
+"Toledo,OH",Applicable for IPI shipments,IT Fee,USD,55,55,HBL,
+"Tucson,AZ",Applicable for IPI shipments,L.O.T.,USD,19,175,CBM,NOT TO EXCEED 800 LBS PER CBM
+"Tucson,AZ",Applicable for IPI shipments,Window Fee,USD,125,125,HBL,
+"Tulsa,OK",Applicable for IPI shipments,L.O.T.,USD,0.04,80,LBS,Whichever is greater
+"Tulsa,OK",Applicable for IPI shipments,L.O.T.,USD,20,80,CBM,Whichever is greater
+"Tulsa,OK",Applicable for IPI shipments,Terminal Fuel Surcharge,USD,35,35,HBL,
+"Tulsa,OK",Applicable for IPI shipments,Admin Fee,USD,45,45,HBL,
+"Tulsa,OK",Applicable for IPI shipments,CFS Documentation Fee,USD,40,40,HBL,
+"Tulsa,OK",Applicable for IPI shipments,IT Fee,USD,20,20,HBL,
+"Washington,DC",Applicable for IPI shipments,L.O.T.,USD,0.03,25,LBS,
+"Washington,DC",Applicable for IPI shipments,IT Fee,USD,100,100,HBL,
+"Wichita,KS",Applicable for IPI shipments,L.O.T.,USD,80,80,HBL,
+"Wilmington,NC",Applicable for IPI shipments,L.O.T.,USD,15,,Pallet,
+"Wilmington,NC",Applicable for IPI shipments,CFS Documentation Fee,USD,45,45,HBL,

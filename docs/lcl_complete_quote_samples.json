@@ -1,0 +1,112 @@
+{
+  "import_direct": {
+    "description": "Direct import - Port to customer door (no IPI)",
+    "input": {
+      "api_key": "your_api_key_here",
+      "shipment_type": "import",
+      "incoterm": "FOB",
+      "origin_port": "CNSHA",
+      "destination_address": {
+        "street": "123 Main St",
+        "city": "Los Angeles",
+        "state": "CA",
+        "zip": "90001",
+        "country": "US"
+      },
+      "cargo": [
+        {
+          "description": "Electronics",
+          "pieces": 10,
+          "weight_lbs": 500,
+          "length_in": 40,
+          "width_in": 30,
+          "height_in": 25
+        }
+      ],
+      "commodity_value": 5000,
+      "commodity_description": "Consumer Electronics",
+      "requires_insurance": true,
+      "include_cost_summary": true
+    }
+  },
+
+  "import_with_ipi": {
+    "description": "Import with IPI - Port to inland city (Interior Point Intermodal)",
+    "input": {
+      "api_key": "your_api_key_here",
+      "shipment_type": "import",
+      "incoterm": "CIF",
+      "origin_port": "CNSHA",
+      "destination_address": {
+        "street": "456 Industrial Blvd",
+        "city": "Chicago",
+        "state": "IL",
+        "zip": "60601",
+        "country": "US"
+      },
+      "cargo": [
+        {
+          "description": "Furniture",
+          "pieces": 20,
+          "weight_lbs": 1500,
+          "length_in": 48,
+          "width_in": 40,
+          "height_in": 36
+        },
+        {
+          "description": "Home Decor",
+          "pieces": 15,
+          "weight_lbs": 800,
+          "length_in": 36,
+          "width_in": 24,
+          "height_in": 24
+        }
+      ],
+      "commodity_value": 12000,
+      "commodity_description": "Furniture and Home Goods",
+      "requires_insurance": true,
+      "include_cost_summary": true
+    }
+  },
+
+  "export": {
+    "description": "Export - Customer door to port",
+    "input": {
+      "api_key": "your_api_key_here",
+      "shipment_type": "export",
+      "incoterm": "EXW",
+      "origin_address": {
+        "street": "789 Factory Rd",
+        "city": "Houston",
+        "state": "TX",
+        "zip": "77001",
+        "country": "US"
+      },
+      "destination_port": "CNSHA",
+      "cargo": [
+        {
+          "description": "Industrial Machinery Parts",
+          "pieces": 8,
+          "weight_lbs": 2500,
+          "length_in": 60,
+          "width_in": 48,
+          "height_in": 48
+        }
+      ],
+      "commodity_value": 25000,
+      "commodity_description": "Machinery Components",
+      "requires_insurance": true,
+      "include_cost_summary": true
+    }
+  },
+
+  "notes": {
+    "shipment_type": "Values: 'import' or 'export'",
+    "incoterm": "Common values: FOB, CIF, EXW, DDP, DAP",
+    "port_codes": "Use 5-character UNLOCODE (e.g., CNSHA=Shanghai, USNYC=New York)",
+    "cargo_dimensions": "All dimensions in inches, weight in pounds",
+    "address_format": "For import: use destination_address. For export: use origin_address",
+    "insurance": "Set requires_insurance=true to include in quote",
+    "cost_summary": "Set include_cost_summary=true to get itemized breakdown"
+  }
+}

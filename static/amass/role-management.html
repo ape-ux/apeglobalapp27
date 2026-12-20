@@ -1,0 +1,262 @@
+<!-- Amass Role Management -->
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Amass Role Management</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: { "display": ["Manrope", "sans-serif"] },
+                },
+            },
+        }
+    </script>
+    <style>
+        ::-webkit-scrollbar { width: 8px; height: 8px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-slate-900 dark:text-white h-screen overflow-hidden flex">
+    <!-- Left Sidebar -->
+    <aside class="w-64 bg-white dark:bg-slate-900 border-r border-slate-200 dark:border-slate-800 flex flex-col shrink-0">
+        <div class="flex flex-col p-4 gap-6">
+            <!-- Branding -->
+            <div class="flex items-center gap-3 px-2">
+                <div class="bg-primary rounded-lg size-10 flex items-center justify-center text-white">
+                    <span class="material-symbols-outlined text-2xl">local_shipping</span>
+                </div>
+                <div class="flex flex-col">
+                    <h1 class="text-lg font-bold leading-tight">Amass</h1>
+                    <p class="text-slate-500 text-xs font-medium">FreightFlow Admin</p>
+                </div>
+            </div>
+
+            <!-- Navigation -->
+            <nav class="flex flex-col gap-1">
+                <a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-600 hover:bg-slate-50 transition-colors" href="#">
+                    <span class="material-symbols-outlined text-slate-500">dashboard</span>
+                    <span class="text-sm font-medium">Dashboard</span>
+                </a>
+                <a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-600 hover:bg-slate-50 transition-colors" href="#">
+                    <span class="material-symbols-outlined text-slate-500">group</span>
+                    <span class="text-sm font-medium">Users</span>
+                </a>
+                <a class="flex items-center gap-3 px-3 py-2.5 rounded-lg bg-primary/10 text-primary" href="#">
+                    <span class="material-symbols-outlined">shield_person</span>
+                    <span class="text-sm font-bold">Roles & Permissions</span>
+                </a>
+                <a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-600 hover:bg-slate-50 transition-colors" href="#">
+                    <span class="material-symbols-outlined text-slate-500">settings</span>
+                    <span class="text-sm font-medium">Settings</span>
+                </a>
+            </nav>
+        </div>
+
+        <!-- User Profile -->
+        <div class="mt-auto p-4 border-t border-slate-200 dark:border-slate-800">
+            <div class="flex items-center gap-3">
+                <div class="size-10 rounded-full bg-primary/20 flex items-center justify-center text-primary font-bold">AD</div>
+                <div class="flex flex-col min-w-0">
+                    <span class="text-sm font-bold truncate">Admin User</span>
+                    <span class="text-xs text-slate-500 truncate">Super Admin</span>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 flex flex-col h-full overflow-hidden">
+        <!-- Header -->
+        <header class="bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 px-8 py-5 shrink-0">
+            <div class="flex items-center justify-between">
+                <div>
+                    <h1 class="text-2xl font-extrabold tracking-tight">Roles & Permissions</h1>
+                    <p class="text-slate-500 text-sm mt-1">Manage access control and user roles for the platform.</p>
+                </div>
+                <button class="flex items-center gap-2 h-10 px-5 rounded-lg bg-primary hover:bg-blue-600 text-white text-sm font-bold shadow-sm transition-colors">
+                    <span class="material-symbols-outlined text-lg">add</span>
+                    <span>Create Role</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- Content -->
+        <div class="flex-1 overflow-y-auto p-8">
+            <div class="max-w-6xl mx-auto space-y-6">
+                <!-- Roles Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Super Admin Role -->
+                    <div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="flex items-start justify-between mb-4">
+                            <div class="size-12 rounded-lg bg-purple-100 dark:bg-purple-900/30 flex items-center justify-center text-purple-600">
+                                <span class="material-symbols-outlined text-2xl">admin_panel_settings</span>
+                            </div>
+                            <span class="px-2 py-1 rounded text-xs font-bold bg-purple-100 text-purple-700">System</span>
+                        </div>
+                        <h3 class="text-lg font-bold mb-1">Super Admin</h3>
+                        <p class="text-sm text-slate-500 mb-4">Full platform access with all permissions enabled.</p>
+                        <div class="flex items-center justify-between pt-4 border-t border-slate-100 dark:border-slate-800">
+                            <div class="flex items-center gap-1 text-slate-500 text-sm">
+                                <span class="material-symbols-outlined text-sm">group</span>
+                                <span>2 users</span>
+                            </div>
+                            <button class="text-primary text-sm font-bold hover:underline">View</button>
+                        </div>
+                    </div>
+
+                    <!-- Operations Manager Role -->
+                    <div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="flex items-start justify-between mb-4">
+                            <div class="size-12 rounded-lg bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center text-blue-600">
+                                <span class="material-symbols-outlined text-2xl">engineering</span>
+                            </div>
+                            <span class="px-2 py-1 rounded text-xs font-bold bg-blue-100 text-blue-700">Custom</span>
+                        </div>
+                        <h3 class="text-lg font-bold mb-1">Operations Manager</h3>
+                        <p class="text-sm text-slate-500 mb-4">Manage shipments, tracking, and logistics operations.</p>
+                        <div class="flex items-center justify-between pt-4 border-t border-slate-100 dark:border-slate-800">
+                            <div class="flex items-center gap-1 text-slate-500 text-sm">
+                                <span class="material-symbols-outlined text-sm">group</span>
+                                <span>5 users</span>
+                            </div>
+                            <button class="text-primary text-sm font-bold hover:underline">Edit</button>
+                        </div>
+                    </div>
+
+                    <!-- Sales Rep Role -->
+                    <div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="flex items-start justify-between mb-4">
+                            <div class="size-12 rounded-lg bg-green-100 dark:bg-green-900/30 flex items-center justify-center text-green-600">
+                                <span class="material-symbols-outlined text-2xl">storefront</span>
+                            </div>
+                            <span class="px-2 py-1 rounded text-xs font-bold bg-green-100 text-green-700">Custom</span>
+                        </div>
+                        <h3 class="text-lg font-bold mb-1">Sales Representative</h3>
+                        <p class="text-sm text-slate-500 mb-4">Access to CRM, quotes, and customer management.</p>
+                        <div class="flex items-center justify-between pt-4 border-t border-slate-100 dark:border-slate-800">
+                            <div class="flex items-center gap-1 text-slate-500 text-sm">
+                                <span class="material-symbols-outlined text-sm">group</span>
+                                <span>12 users</span>
+                            </div>
+                            <button class="text-primary text-sm font-bold hover:underline">Edit</button>
+                        </div>
+                    </div>
+
+                    <!-- Customer Role -->
+                    <div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="flex items-start justify-between mb-4">
+                            <div class="size-12 rounded-lg bg-orange-100 dark:bg-orange-900/30 flex items-center justify-center text-orange-600">
+                                <span class="material-symbols-outlined text-2xl">person</span>
+                            </div>
+                            <span class="px-2 py-1 rounded text-xs font-bold bg-orange-100 text-orange-700">External</span>
+                        </div>
+                        <h3 class="text-lg font-bold mb-1">Customer</h3>
+                        <p class="text-sm text-slate-500 mb-4">View shipments, request quotes, access portal.</p>
+                        <div class="flex items-center justify-between pt-4 border-t border-slate-100 dark:border-slate-800">
+                            <div class="flex items-center gap-1 text-slate-500 text-sm">
+                                <span class="material-symbols-outlined text-sm">group</span>
+                                <span>48 users</span>
+                            </div>
+                            <button class="text-primary text-sm font-bold hover:underline">Edit</button>
+                        </div>
+                    </div>
+
+                    <!-- Read Only Role -->
+                    <div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="flex items-start justify-between mb-4">
+                            <div class="size-12 rounded-lg bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-600">
+                                <span class="material-symbols-outlined text-2xl">visibility</span>
+                            </div>
+                            <span class="px-2 py-1 rounded text-xs font-bold bg-slate-100 text-slate-700">System</span>
+                        </div>
+                        <h3 class="text-lg font-bold mb-1">Read Only</h3>
+                        <p class="text-sm text-slate-500 mb-4">View-only access to dashboards and reports.</p>
+                        <div class="flex items-center justify-between pt-4 border-t border-slate-100 dark:border-slate-800">
+                            <div class="flex items-center gap-1 text-slate-500 text-sm">
+                                <span class="material-symbols-outlined text-sm">group</span>
+                                <span>3 users</span>
+                            </div>
+                            <button class="text-primary text-sm font-bold hover:underline">View</button>
+                        </div>
+                    </div>
+
+                    <!-- Add New Role Card -->
+                    <div class="bg-slate-50 dark:bg-slate-800/50 rounded-xl border-2 border-dashed border-slate-300 dark:border-slate-700 p-6 flex flex-col items-center justify-center text-center hover:border-primary hover:bg-primary/5 transition-colors cursor-pointer min-h-[200px]">
+                        <div class="size-12 rounded-lg bg-slate-200 dark:bg-slate-700 flex items-center justify-center text-slate-500 mb-3">
+                            <span class="material-symbols-outlined text-2xl">add</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-600 dark:text-slate-400">Create New Role</h3>
+                        <p class="text-sm text-slate-500 mt-1">Define custom permissions</p>
+                    </div>
+                </div>
+
+                <!-- Permissions Matrix -->
+                <div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden">
+                    <div class="px-6 py-4 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between">
+                        <h2 class="text-lg font-bold">Permissions Matrix</h2>
+                        <button class="text-primary text-sm font-bold hover:underline">Export</button>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full">
+                            <thead class="bg-slate-50 dark:bg-slate-800/50">
+                                <tr>
+                                    <th class="text-left px-6 py-3 text-xs font-bold text-slate-500 uppercase tracking-wider">Permission</th>
+                                    <th class="text-center px-4 py-3 text-xs font-bold text-slate-500 uppercase tracking-wider">Super Admin</th>
+                                    <th class="text-center px-4 py-3 text-xs font-bold text-slate-500 uppercase tracking-wider">Ops Manager</th>
+                                    <th class="text-center px-4 py-3 text-xs font-bold text-slate-500 uppercase tracking-wider">Sales Rep</th>
+                                    <th class="text-center px-4 py-3 text-xs font-bold text-slate-500 uppercase tracking-wider">Customer</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+                                <tr>
+                                    <td class="px-6 py-3 text-sm font-medium">Manage Users</td>
+                                    <td class="text-center px-4 py-3"><span class="material-symbols-outlined text-green-600">check_circle</span></td>
+                                    <td class="text-center px-4 py-3"><span class="material-symbols-outlined text-slate-300">cancel</span></td>
+                                    <td class="text-center px-4 py-3"><span class="material-symbols-outlined text-slate-300">cancel</span></td>
+                                    <td class="text-center px-4 py-3"><span class="material-symbols-outlined text-slate-300">cancel</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="px-6 py-3 text-sm font-medium">View Shipments</td>
+                                    <td class="text-center px-4 py-3"><span class="material-symbols-outlined text-green-600">check_circle</span></td>
+                                    <td class="text-center px-4 py-3"><span class="material-symbols-outlined text-green-600">check_circle</span></td>
+                                    <td class="text-center px-4 py-3"><span class="material-symbols-outlined text-green-600">check_circle</span></td>
+                                    <td class="text-center px-4 py-3"><span class="material-symbols-outlined text-green-600">check_circle</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="px-6 py-3 text-sm font-medium">Create Quotes</td>
+                                    <td class="text-center px-4 py-3"><span class="material-symbols-outlined text-green-600">check_circle</span></td>
+                                    <td class="text-center px-4 py-3"><span class="material-symbols-outlined text-green-600">check_circle</span></td>
+                                    <td class="text-center px-4 py-3"><span class="material-symbols-outlined text-green-600">check_circle</span></td>
+                                    <td class="text-center px-4 py-3"><span class="material-symbols-outlined text-slate-300">cancel</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="px-6 py-3 text-sm font-medium">Access Reports</td>
+                                    <td class="text-center px-4 py-3"><span class="material-symbols-outlined text-green-600">check_circle</span></td>
+                                    <td class="text-center px-4 py-3"><span class="material-symbols-outlined text-green-600">check_circle</span></td>
+                                    <td class="text-center px-4 py-3"><span class="material-symbols-outlined text-amber-500">radio_button_partial</span></td>
+                                    <td class="text-center px-4 py-3"><span class="material-symbols-outlined text-slate-300">cancel</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+
+    /* Primary color HSL values - dynamically set by TenantContext */
+    /* Default: Orange #F97316 (H:24, S:95%, L:53%) */
+    --primary-h: 24;
+    --primary-s: 95%;
+    --primary-l: 53%;
+
+    /* Success color HSL values */
+    --success-h: 160;
+    --success-s: 84%;
+    --success-l: 39%;
+
+    /* Warning color HSL values */
+    --warning-h: 38;
+    --warning-s: 92%;
+    --warning-l: 50%;
+
+    /* Info color HSL values */
+    --info-h: 217;
+    --info-s: 91%;
+    --info-l: 60%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+  }
+}

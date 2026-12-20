@@ -1,0 +1,132 @@
+%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#F59E0B', 'primaryTextColor': '#1A1A2E', 'primaryBorderColor': '#D97706', 'lineColor': '#06B6D4', 'secondaryColor': '#A855F7', 'tertiaryColor': '#10B981'}}}%%
+
+graph TB
+    subgraph CLIENT["🖥️ CLIENT LAYER"]
+        direction TB
+        WEB["React Web App<br/>TypeScript + TailwindCSS"]
+        MOBILE["Mobile PWA<br/>Responsive Design"]
+    end
+
+    subgraph PRESENTATION["📱 PRESENTATION LAYER"]
+        direction TB
+        DASH["Dashboards"]
+        FORMS["Forms & Widgets"]
+        COMPONENTS["UI Components<br/>shadcn/ui"]
+        
+        subgraph DASHBOARDS["Dashboard Views"]
+            CMD["Command Center"]
+            ADMIN["Admin Dashboard"]
+            CFS["CFS Dashboard"]
+        end
+        
+        subgraph FORM_MODULES["Form Modules"]
+            QUOTE["Quote Forms"]
+            SHIP["Shipment Forms"]
+            BOOK["Booking Forms"]
+            INV["Invoice Forms"]
+            ARR["Arrival Notices"]
+        end
+    end
+
+    subgraph API_LAYER["🔌 API GATEWAY"]
+        direction TB
+        REST["REST APIs<br/>Xano Endpoints"]
+        AUTH["JWT Authentication"]
+        MCP["MCP Server<br/>AI Tool Interface"]
+    end
+
+    subgraph BUSINESS["⚙️ BUSINESS LOGIC"]
+        direction TB
+        
+        subgraph AGENTS["AI Agents"]
+            EMAIL_AGENT["Email Parser Agent"]
+            PRICING_AGENT["Pricing Agent"]
+            BOOKING_AGENT["Booking Agent"]
+            DISPATCH_AGENT["Dispatch Agent"]
+        end
+        
+        subgraph FUNCTIONS["Xano Functions"]
+            RATE_CALC["Rate Calculator"]
+            IPI_CALC["IPI Cost Calculator"]
+            WM_CALC["W/M Calculator"]
+            GEO["Geocoding Service"]
+        end
+        
+        subgraph MIDDLEWARE["Middleware"]
+            VALIDATE["Validation"]
+            LOGGING["Audit Logging"]
+            TRANSFORM["Data Transform"]
+        end
+    end
+
+    subgraph DATA["💾 DATA LAYER"]
+        direction TB
+        POSTGRES[("PostgreSQL<br/>Xano Database")]
+        
+        subgraph TABLES["Core Tables"]
+            T_QUOTES["quotes"]
+            T_SHIP["shipments"]
+            T_CUST["customers"]
+            T_CARR["carriers"]
+            T_RATES["rates"]
+            T_INV["invoices"]
+        end
+    end
+
+    subgraph INTEGRATIONS["🔗 EXTERNAL INTEGRATIONS"]
+        direction TB
+        
+        subgraph EMAIL_INT["Email Services"]
+            OUTLOOK["Microsoft 365<br/>Outlook API"]
+            GMAIL["Gmail API"]
+        end
+        
+        subgraph CARRIER_INT["Carrier APIs"]
+            TAI["TAI Cloud<br/>LTL Rates"]
+            ECHO["Echo Global<br/>Multi-modal"]
+            STG["STG USA<br/>CFS/Drayage"]
+        end
+        
+        subgraph OTHER_INT["Other Services"]
+            SENDGRID["SendGrid<br/>Email Delivery"]
+            MAPS["Google Maps<br/>Geocoding"]
+        end
+    end
+
+    %% Connections
+    WEB --> REST
+    MOBILE --> REST
+    
+    REST --> AUTH
+    AUTH --> DASH
+    AUTH --> FORMS
+    
+    DASHBOARDS --> API_LAYER
+    FORM_MODULES --> API_LAYER
+    
+    REST --> AGENTS
+    REST --> FUNCTIONS
+    MCP --> AGENTS
+    
+    AGENTS --> MIDDLEWARE
+    FUNCTIONS --> MIDDLEWARE
+    MIDDLEWARE --> POSTGRES
+    
+    AGENTS --> EMAIL_INT
+    AGENTS --> CARRIER_INT
+    FUNCTIONS --> OTHER_INT
+    
+    %% Styling
+    classDef clientStyle fill:#1E3A5F,stroke:#06B6D4,color:#fff
+    classDef presentStyle fill:#F59E0B,stroke:#D97706,color:#fff
+    classDef apiStyle fill:#06B6D4,stroke:#0891B2,color:#fff
+    classDef businessStyle fill:#A855F7,stroke:#9333EA,color:#fff
+    classDef dataStyle fill:#10B981,stroke:#059669,color:#fff
+    classDef intStyle fill:#EC4899,stroke:#DB2777,color:#fff
+    
+    class WEB,MOBILE clientStyle
+    class CMD,ADMIN,CFS,QUOTE,SHIP,BOOK,INV,ARR presentStyle
+    class REST,AUTH,MCP apiStyle
+    class EMAIL_AGENT,PRICING_AGENT,BOOKING_AGENT,DISPATCH_AGENT,RATE_CALC,IPI_CALC,WM_CALC,GEO,VALIDATE,LOGGING,TRANSFORM businessStyle
+    class POSTGRES,T_QUOTES,T_SHIP,T_CUST,T_CARR,T_RATES,T_INV dataStyle
+    class OUTLOOK,GMAIL,TAI,ECHO,STG,SENDGRID,MAPS intStyle

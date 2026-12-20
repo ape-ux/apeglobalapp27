@@ -1,0 +1,10 @@
+# FreightFlow Pro Orchestrator Agent - Python Dependencies
+
+# Claude Agent SDK
+claude-agent-sdk>=0.1.18
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Async support (included with SDK but listed for clarity)
+anyio>=4.0.0

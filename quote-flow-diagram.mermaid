@@ -1,0 +1,150 @@
+%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#F59E0B'}}}%%
+
+flowchart TB
+    subgraph QUOTE_FLOW["📋 QUOTE TO BOOKING WORKFLOW"]
+        direction TB
+        
+        %% Entry Points
+        START((Start))
+        
+        subgraph ENTRY["Entry Points"]
+            E1["📧 Email Received"]
+            E2["📝 Manual Entry"]
+            E3["🔄 Repeat Quote"]
+        end
+        
+        %% Email Processing
+        subgraph EMAIL_PROC["AI Email Processing"]
+            EP1["Parse Email Content"]
+            EP2["Extract Shipment Details"]
+            EP3["Identify Customer"]
+            EP4["Validate Data"]
+        end
+        
+        %% Quote Creation
+        subgraph QUOTE_CREATE["Quote Creation"]
+            QC1["Select Mode<br/>LTL/FTL/LCL/FCL/Air"]
+            QC2["Enter Origin/Destination"]
+            QC3["Add Cargo Details"]
+            QC4["Select Services"]
+            QC5["Assign Customer"]
+        end
+        
+        %% Rate Calculation
+        subgraph RATE_CALC["Rate Calculation"]
+            RC1["Call Carrier APIs<br/>TAI, Echo"]
+            RC2["Calculate IPI Costs"]
+            RC3["Apply Markup Rules"]
+            RC4["Add Accessorials"]
+            RC5["Generate Total"]
+        end
+        
+        %% Quote Review
+        subgraph QUOTE_REVIEW["Quote Review"]
+            QR1["Review Rates"]
+            QR2["Adjust Pricing"]
+            QR3["Add Notes"]
+            QR4{{"Approve?"}}
+        end
+        
+        %% Quote Delivery
+        subgraph QUOTE_SEND["Quote Delivery"]
+            QS1["Generate PDF"]
+            QS2["Send Email"]
+            QS3["Log Activity"]
+        end
+        
+        %% Customer Response
+        subgraph RESPONSE["Customer Response"]
+            R1{{"Response?"}}
+            R2["Accepted ✅"]
+            R3["Rejected ❌"]
+            R4["Revision 🔄"]
+        end
+        
+        %% Booking Process
+        subgraph BOOKING["Booking Process"]
+            B1["Convert to Booking"]
+            B2["Add Pickup Details"]
+            B3["Assign Carrier"]
+            B4["Schedule Pickup"]
+            B5["Generate BOL"]
+            B6["Send Confirmation"]
+        end
+        
+        %% Shipment Tracking
+        subgraph TRACKING["Shipment Lifecycle"]
+            T1["📦 Booked"]
+            T2["🚛 Picked Up"]
+            T3["🛣️ In Transit"]
+            T4["📍 Out for Delivery"]
+            T5["✅ Delivered"]
+        end
+        
+        %% Invoicing
+        subgraph INVOICE["Invoicing"]
+            I1["Generate Invoice"]
+            I2["Send to Customer"]
+            I3["Track Payment"]
+            I4["Mark Paid"]
+        end
+        
+        FINISH((End))
+    end
+    
+    %% Flow Connections
+    START --> ENTRY
+    
+    E1 --> EMAIL_PROC
+    E2 --> QUOTE_CREATE
+    E3 --> QUOTE_CREATE
+    
+    EP1 --> EP2 --> EP3 --> EP4
+    EP4 --> QUOTE_CREATE
+    
+    QC1 --> QC2 --> QC3 --> QC4 --> QC5
+    QC5 --> RATE_CALC
+    
+    RC1 --> RC2 --> RC3 --> RC4 --> RC5
+    RC5 --> QUOTE_REVIEW
+    
+    QR1 --> QR2 --> QR3 --> QR4
+    QR4 -->|Yes| QUOTE_SEND
+    QR4 -->|No| QC1
+    
+    QS1 --> QS2 --> QS3
+    QS3 --> RESPONSE
+    
+    R1 --> R2 & R3 & R4
+    R2 --> BOOKING
+    R3 --> FINISH
+    R4 --> QC1
+    
+    B1 --> B2 --> B3 --> B4 --> B5 --> B6
+    B6 --> TRACKING
+    
+    T1 --> T2 --> T3 --> T4 --> T5
+    T5 --> INVOICE
+    
+    I1 --> I2 --> I3 --> I4
+    I4 --> FINISH
+    
+    %% Styling
+    classDef startEnd fill:#1E3A5F,stroke:#06B6D4,color:#fff
+    classDef entry fill:#F59E0B,stroke:#D97706,color:#fff
+    classDef process fill:#06B6D4,stroke:#0891B2,color:#fff
+    classDef decision fill:#A855F7,stroke:#9333EA,color:#fff
+    classDef success fill:#10B981,stroke:#059669,color:#fff
+    classDef error fill:#EF4444,stroke:#DC2626,color:#fff
+    
+    class START,FINISH startEnd
+    class E1,E2,E3 entry
+    class EP1,EP2,EP3,EP4,QC1,QC2,QC3,QC4,QC5 process
+    class RC1,RC2,RC3,RC4,RC5 process
+    class QR1,QR2,QR3,QS1,QS2,QS3 process
+    class B1,B2,B3,B4,B5,B6 process
+    class T1,T2,T3,T4 process
+    class I1,I2,I3 process
+    class QR4,R1 decision
+    class R2,T5,I4 success
+    class R3 error

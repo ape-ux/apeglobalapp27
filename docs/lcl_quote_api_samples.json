@@ -1,0 +1,218 @@
+{
+  "import_direct_port_city": {
+    "description": "Import to port city (LA) - No IPI needed",
+    "input": {
+      "api_key": "your_api_key_here",
+      "direction": "import",
+      "origin_port": "CNSHA",
+      "origin_country": "CN",
+      "origin_gateway": "CNSHA",
+      "destination_port": "USLAX",
+      "destination_country": "US",
+      "destination_cfs": "STG",
+      "destination_zip": "90001",
+      "destination_city": "Los Angeles",
+      "destination_state": "CA",
+      "cbm": 2.5,
+      "weight_kg": 500,
+      "pieces": 10,
+      "commodity": "Electronics",
+      "is_hazmat": false,
+      "service_type": "standard",
+      "door_delivery": true,
+      "customer_name": "ABC Company",
+      "customer_email": "customer@abccompany.com",
+      "requested_by": "John Smith",
+      "include_origin_charges": true,
+      "include_destination_charges": true,
+      "include_ipi_breakdown": true,
+      "include_cost_summary": true
+    }
+  },
+
+  "import_with_ipi_inland": {
+    "description": "Import to inland city (Chicago) - IPI rail required",
+    "input": {
+      "api_key": "your_api_key_here",
+      "direction": "import",
+      "origin_port": "CNSHA",
+      "origin_country": "CN",
+      "origin_gateway": "CNSHA",
+      "destination_port": "USLAX",
+      "destination_country": "US",
+      "destination_cfs": "STG",
+      "destination_zip": "60601",
+      "destination_city": "Chicago",
+      "destination_state": "IL",
+      "cbm": 5.0,
+      "weight_kg": 1200,
+      "pieces": 25,
+      "commodity": "Furniture",
+      "is_hazmat": false,
+      "service_type": "standard",
+      "door_delivery": true,
+      "customer_name": "Furniture Imports LLC",
+      "customer_email": "imports@furnitureco.com",
+      "requested_by": "Sarah Johnson",
+      "include_origin_charges": true,
+      "include_destination_charges": true,
+      "include_ipi_breakdown": true,
+      "include_cost_summary": true
+    }
+  },
+
+  "export_us_to_china": {
+    "description": "Export from US to China",
+    "input": {
+      "api_key": "your_api_key_here",
+      "direction": "export",
+      "origin_port": "USHOU",
+      "origin_country": "US",
+      "origin_gateway": "USHOU",
+      "destination_port": "CNSHA",
+      "destination_country": "CN",
+      "destination_cfs": "",
+      "destination_zip": "77001",
+      "destination_city": "Houston",
+      "destination_state": "TX",
+      "cbm": 8.0,
+      "weight_kg": 2000,
+      "pieces": 15,
+      "commodity": "Industrial Machinery Parts",
+      "is_hazmat": false,
+      "service_type": "express",
+      "door_delivery": false,
+      "customer_name": "Texas Manufacturing Inc",
+      "customer_email": "export@texasmfg.com",
+      "requested_by": "Mike Davis",
+      "include_origin_charges": true,
+      "include_destination_charges": true,
+      "include_ipi_breakdown": false,
+      "include_cost_summary": true
+    }
+  },
+
+  "import_hazmat": {
+    "description": "Import with hazardous materials",
+    "input": {
+      "api_key": "your_api_key_here",
+      "direction": "import",
+      "origin_port": "CNSHA",
+      "origin_country": "CN",
+      "origin_gateway": "CNSHA",
+      "destination_port": "USNYC",
+      "destination_country": "US",
+      "destination_cfs": "STG",
+      "destination_zip": "10001",
+      "destination_city": "New York",
+      "destination_state": "NY",
+      "cbm": 3.0,
+      "weight_kg": 800,
+      "pieces": 12,
+      "commodity": "Industrial Chemicals",
+      "is_hazmat": true,
+      "service_type": "standard",
+      "door_delivery": true,
+      "customer_name": "Chemical Supplies Corp",
+      "customer_email": "logistics@chemsupply.com",
+      "requested_by": "Lisa Chen",
+      "include_origin_charges": true,
+      "include_destination_charges": true,
+      "include_ipi_breakdown": true,
+      "include_cost_summary": true
+    }
+  },
+
+  "import_minimal": {
+    "description": "Minimal import quote - port to port only",
+    "input": {
+      "api_key": "your_api_key_here",
+      "direction": "import",
+      "origin_port": "CNSHA",
+      "origin_country": "CN",
+      "origin_gateway": "CNSHA",
+      "destination_port": "USLAX",
+      "destination_country": "US",
+      "destination_cfs": "",
+      "destination_zip": "",
+      "destination_city": "",
+      "destination_state": "",
+      "cbm": 1.0,
+      "weight_kg": 200,
+      "pieces": 5,
+      "commodity": "Textiles",
+      "is_hazmat": false,
+      "service_type": "economy",
+      "door_delivery": false,
+      "customer_name": "Test Customer",
+      "customer_email": "test@example.com",
+      "requested_by": "API Test",
+      "include_origin_charges": false,
+      "include_destination_charges": false,
+      "include_ipi_breakdown": false,
+      "include_cost_summary": true
+    }
+  },
+
+  "field_definitions": {
+    "api_key": "Your API authentication key from customer_api_key table",
+    "direction": "Either 'import' or 'export'",
+    "origin_port": "5-char UNLOCODE (e.g., CNSHA=Shanghai, USNYC=New York)",
+    "origin_country": "2-char ISO country code (e.g., CN, US, JP)",
+    "origin_gateway": "Main port of origin/departure",
+    "destination_port": "5-char UNLOCODE for destination port",
+    "destination_country": "2-char ISO country code",
+    "destination_cfs": "CFS facility code (use 'STG' for STG terminal)",
+    "destination_zip": "Destination postal code (required for door delivery)",
+    "destination_city": "Destination city name",
+    "destination_state": "US state code (e.g., CA, IL, TX)",
+    "cbm": "Total volume in cubic meters",
+    "weight_kg": "Total weight in kilograms",
+    "pieces": "Number of pieces/cartons",
+    "commodity": "Description of goods",
+    "is_hazmat": "Boolean - true if dangerous goods",
+    "service_type": "Options: 'standard', 'express', 'economy'",
+    "door_delivery": "Boolean - true for door-to-door service",
+    "customer_name": "Customer/company name",
+    "customer_email": "Contact email",
+    "requested_by": "Person requesting the quote",
+    "include_origin_charges": "Include origin port/terminal fees",
+    "include_destination_charges": "Include destination port/terminal fees",
+    "include_ipi_breakdown": "Include IPI rail cost breakdown (if applicable)",
+    "include_cost_summary": "Include itemized cost summary"
+  },
+
+  "common_port_codes": {
+    "china": {
+      "CNSHA": "Shanghai",
+      "CNYTN": "Yantian",
+      "CNNGB": "Ningbo",
+      "CNQIN": "Qingdao",
+      "CNXMN": "Xiamen"
+    },
+    "usa": {
+      "USLAX": "Los Angeles",
+      "USNYC": "New York",
+      "USSEA": "Seattle",
+      "USHOU": "Houston",
+      "USCHI": "Chicago",
+      "USSAV": "Savannah"
+    }
+  },
+
+  "ipi_detection": {
+    "note": "IPI (Interior Point Intermodal) is automatically detected",
+    "triggers_ipi": [
+      "Chicago, IL (60601) - inland from LA/NY ports",
+      "Dallas, TX - inland from Houston",
+      "Phoenix, AZ - inland from LA",
+      "Denver, CO - inland from all ports"
+    ],
+    "no_ipi_needed": [
+      "Los Angeles, CA - port city",
+      "New York, NY - port city",
+      "Houston, TX - port city",
+      "Seattle, WA - port city"
+    ]
+  }
+}

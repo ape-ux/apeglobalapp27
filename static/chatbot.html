@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FreightFlow Pro - AI Quote Assistant</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .chat-container {
+      width: 100%;
+      max-width: 800px;
+      background: #ffffff;
+      border-radius: 16px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      height: 90vh;
+      max-height: 800px;
+    }
+
+    .chat-header {
+      background: linear-gradient(135deg, #0f4c75 0%, #1b262c 100%);
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .chat-header h1 {
+      font-size: 1.5rem;
+      margin-bottom: 5px;
+    }
+
+    .chat-header p {
+      font-size: 0.85rem;
+      opacity: 0.8;
+    }
+
+    .status-indicator {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 10px;
+      font-size: 0.8rem;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      background: #4ade80;
+      border-radius: 50%;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.5; }
+    }
+
+    .chat-messages {
+      flex: 1;
+      overflow-y: auto;
+      padding: 20px;
+      background: #f8fafc;
+    }
+
+    .message {
+      margin-bottom: 16px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .message.user {
+      align-items: flex-end;
+    }
+
+    .message.assistant {
+      align-items: flex-start;
+    }
+
+    .message-bubble {
+      max-width: 80%;
+      padding: 12px 16px;
+      border-radius: 16px;
+      font-size: 0.95rem;
+      line-height: 1.5;
+      white-space: pre-wrap;
+    }
+
+    .message.user .message-bubble {
+      background: linear-gradient(135deg, #0f4c75 0%, #1b262c 100%);
+      color: white;
+      border-bottom-right-radius: 4px;
+    }
+
+    .message.assistant .message-bubble {
+      background: white;
+      color: #1e293b;
+      border: 1px solid #e2e8f0;
+      border-bottom-left-radius: 4px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    }
+
+    .message-time {
+      font-size: 0.7rem;
+      color: #94a3b8;
+      margin-top: 4px;
+      padding: 0 8px;
+    }
+
+    .typing-indicator {
+      display: flex;
+      gap: 4px;
+      padding: 12px 16px;
+      background: white;
+      border-radius: 16px;
+      border: 1px solid #e2e8f0;
+      width: fit-content;
+    }
+
+    .typing-dot {
+      width: 8px;
+      height: 8px;
+      background: #94a3b8;
+      border-radius: 50%;
+      animation: typing 1.4s infinite;
+    }
+
+    .typing-dot:nth-child(2) { animation-delay: 0.2s; }
+    .typing-dot:nth-child(3) { animation-delay: 0.4s; }
+
+    @keyframes typing {
+      0%, 60%, 100% { transform: translateY(0); }
+      30% { transform: translateY(-8px); }
+    }
+
+    .chat-input-area {
+      padding: 16px 20px;
+      background: white;
+      border-top: 1px solid #e2e8f0;
+    }
+
+    .input-container {
+      display: flex;
+      gap: 12px;
+      align-items: flex-end;
+    }
+
+    .input-wrapper {
+      flex: 1;
+      position: relative;
+    }
+
+    textarea {
+      width: 100%;
+      padding: 12px 16px;
+      border: 2px solid #e2e8f0;
+      border-radius: 12px;
+      font-size: 0.95rem;
+      font-family: inherit;
+      resize: none;
+      min-height: 48px;
+      max-height: 120px;
+      transition: border-color 0.2s;
+    }
+
+    textarea:focus {
+      outline: none;
+      border-color: #0f4c75;
+    }
+
+    textarea::placeholder {
+      color: #94a3b8;
+    }
+
+    button {
+      background: linear-gradient(135deg, #0f4c75 0%, #1b262c 100%);
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 12px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    button:hover:not(:disabled) {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(15, 76, 117, 0.4);
+    }
+
+    button:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+
+    .quick-prompts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .quick-prompt {
+      background: #f1f5f9;
+      border: 1px solid #e2e8f0;
+      padding: 8px 12px;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .quick-prompt:hover {
+      background: #e2e8f0;
+      border-color: #0f4c75;
+    }
+
+    .tools-used {
+      margin-top: 8px;
+      padding: 8px 12px;
+      background: #f0fdf4;
+      border-radius: 8px;
+      font-size: 0.75rem;
+      color: #166534;
+    }
+
+    .tools-used summary {
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    .tool-list {
+      margin-top: 8px;
+      padding-left: 16px;
+    }
+
+    .error-message {
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      color: #dc2626;
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin-bottom: 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="chat-container">
+    <div class="chat-header">
+      <h1>FreightFlow Pro AI Assistant</h1>
+      <p>LCL Ocean Freight Quoting Specialist</p>
+      <div class="status-indicator">
+        <span class="status-dot"></span>
+        <span>Amass Amb Pricing Manager Online</span>
+      </div>
+    </div>
+
+    <div class="chat-messages" id="chatMessages">
+      <div class="message assistant">
+        <div class="message-bubble">
+Hello! I'm the FreightFlow Pro AI Assistant, your LCL ocean freight quoting specialist.
+
+I can help you with:
+- LCL quote requests (origin to destination)
+- Freight class calculations
+- Terminal fee estimates
+- Trucking rates to CFS facilities
+
+Just describe your shipment details and I'll generate a comprehensive quote for you!
+        </div>
+        <span class="message-time">Just now</span>
+      </div>
+    </div>
+
+    <div class="chat-input-area">
+      <div class="quick-prompts">
+        <span class="quick-prompt" onclick="useQuickPrompt(this)">Quote LA to Mumbai, 2 pallets 500kg</span>
+        <span class="quick-prompt" onclick="useQuickPrompt(this)">Freight class for 120x100x150cm 500kg</span>
+        <span class="quick-prompt" onclick="useQuickPrompt(this)">LCL rates from LAX to Shanghai</span>
+      </div>
+      <div class="input-container">
+        <div class="input-wrapper">
+          <textarea
+            id="userInput"
+            placeholder="Describe your shipment or ask a question..."
+            rows="1"
+            onkeydown="handleKeyDown(event)"
+            oninput="autoResize(this)"
+          ></textarea>
+        </div>
+        <button id="sendBtn" onclick="sendMessage()">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 2L11 13M22 2L15 22L11 13M11 13L2 9L22 2"/>
+          </svg>
+          Send
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Configuration - Update this URL to your Xano endpoint
+    const API_URL = 'https://app.apeglobal.io/api:5e9BgwVw/agent-chat';
+
+    const chatMessages = document.getElementById('chatMessages');
+    const userInput = document.getElementById('userInput');
+    const sendBtn = document.getElementById('sendBtn');
+
+    function autoResize(textarea) {
+      textarea.style.height = 'auto';
+      textarea.style.height = Math.min(textarea.scrollHeight, 120) + 'px';
+    }
+
+    function handleKeyDown(event) {
+      if (event.key === 'Enter' && !event.shiftKey) {
+        event.preventDefault();
+        sendMessage();
+      }
+    }
+
+    function useQuickPrompt(element) {
+      userInput.value = element.textContent;
+      userInput.focus();
+      autoResize(userInput);
+    }
+
+    function formatTime() {
+      return new Date().toLocaleTimeString('en-US', {
+        hour: 'numeric',
+        minute: '2-digit',
+        hour12: true
+      });
+    }
+
+    function addMessage(content, isUser, toolsUsed = null) {
+      const messageDiv = document.createElement('div');
+      messageDiv.className = `message ${isUser ? 'user' : 'assistant'}`;
+
+      let toolsHtml = '';
+      if (toolsUsed && toolsUsed.length > 0) {
+        const toolNames = toolsUsed.map(t => t.toolName || t).filter(Boolean);
+        if (toolNames.length > 0) {
+          toolsHtml = `
+            <details class="tools-used">
+              <summary>Tools used (${toolNames.length})</summary>
+              <ul class="tool-list">
+                ${toolNames.map(t => `<li>${t}</li>`).join('')}
+              </ul>
+            </details>
+          `;
+        }
+      }
+
+      messageDiv.innerHTML = `
+        <div class="message-bubble">${escapeHtml(content)}</div>
+        ${toolsHtml}
+        <span class="message-time">${formatTime()}</span>
+      `;
+
+      chatMessages.appendChild(messageDiv);
+      chatMessages.scrollTop = chatMessages.scrollHeight;
+    }
+
+    function addTypingIndicator() {
+      const typingDiv = document.createElement('div');
+      typingDiv.className = 'message assistant';
+      typingDiv.id = 'typingIndicator';
+      typingDiv.innerHTML = `
+        <div class="typing-indicator">
+          <span class="typing-dot"></span>
+          <span class="typing-dot"></span>
+          <span class="typing-dot"></span>
+        </div>
+      `;
+      chatMessages.appendChild(typingDiv);
+      chatMessages.scrollTop = chatMessages.scrollHeight;
+    }
+
+    function removeTypingIndicator() {
+      const typing = document.getElementById('typingIndicator');
+      if (typing) typing.remove();
+    }
+
+    function addError(message) {
+      const errorDiv = document.createElement('div');
+      errorDiv.className = 'error-message';
+      errorDiv.textContent = message;
+      chatMessages.appendChild(errorDiv);
+      chatMessages.scrollTop = chatMessages.scrollHeight;
+    }
+
+    function escapeHtml(text) {
+      const div = document.createElement('div');
+      div.textContent = text;
+      return div.innerHTML;
+    }
+
+    async function sendMessage() {
+      const message = userInput.value.trim();
+      if (!message) return;
+
+      // Add user message
+      addMessage(message, true);
+      userInput.value = '';
+      userInput.style.height = 'auto';
+
+      // Disable input while processing
+      sendBtn.disabled = true;
+      userInput.disabled = true;
+      addTypingIndicator();
+
+      try {
+        const response = await fetch(API_URL, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json'
+          },
+          body: JSON.stringify({
+            prompt: message
+          })
+        });
+
+        removeTypingIndicator();
+
+        if (!response.ok) {
+          throw new Error(`HTTP error! status: ${response.status}`);
+        }
+
+        const data = await response.json();
+
+        // Extract the response text and tools used
+        let responseText = '';
+        let toolsUsed = [];
+
+        if (typeof data === 'string') {
+          responseText = data;
+        } else if (data.result) {
+          responseText = data.result;
+          toolsUsed = data.steps || [];
+        } else if (data.response_text) {
+          responseText = data.response_text;
+        } else if (data.message) {
+          responseText = data.message;
+        } else {
+          responseText = JSON.stringify(data, null, 2);
+        }
+
+        addMessage(responseText, false, toolsUsed);
+
+      } catch (error) {
+        removeTypingIndicator();
+        console.error('Error:', error);
+        addError(`Failed to get response: ${error.message}. Please check if the API endpoint is correct.`);
+      } finally {
+        sendBtn.disabled = false;
+        userInput.disabled = false;
+        userInput.focus();
+      }
+    }
+  </script>
+</body>
+</html>

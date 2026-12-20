@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FreightFlow AI - Quote Widgets Demo</title>
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+      min-height: 100vh;
+    }
+
+    .demo-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 60px 20px;
+    }
+
+    .demo-header {
+      text-align: center;
+      margin-bottom: 60px;
+      color: white;
+    }
+
+    .demo-header h1 {
+      font-size: 56px;
+      font-weight: 800;
+      margin-bottom: 16px;
+      background: linear-gradient(135deg, #f59e0b, #06b6d4, #a855f7);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .demo-header p {
+      font-size: 20px;
+      color: #94a3b8;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .widgets-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+      gap: 40px;
+      margin-bottom: 60px;
+    }
+
+    .widget-card {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 20px;
+      padding: 40px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      transition: all 0.3s ease;
+    }
+
+    .widget-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+      border-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .widget-title {
+      font-size: 24px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      color: white;
+    }
+
+    .widget-description {
+      font-size: 16px;
+      color: #94a3b8;
+      margin-bottom: 24px;
+      line-height: 1.6;
+    }
+
+    .widget-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 24px;
+      background: linear-gradient(135deg, #f59e0b, #d97706);
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 600;
+      transition: all 0.2s;
+    }
+
+    .widget-link:hover {
+      transform: translateX(4px);
+      box-shadow: 0 4px 12px rgba(245, 158, 11, 0.4);
+    }
+
+    .widget-link.ocean {
+      background: linear-gradient(135deg, #06b6d4, #0891b2);
+    }
+
+    .widget-link.ocean:hover {
+      box-shadow: 0 4px 12px rgba(6, 182, 212, 0.4);
+    }
+
+    .widget-link.air {
+      background: linear-gradient(135deg, #a855f7, #ec4899);
+    }
+
+    .widget-link.air:hover {
+      box-shadow: 0 4px 12px rgba(168, 85, 247, 0.4);
+    }
+
+    .features-section {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 20px;
+      padding: 40px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      margin-top: 60px;
+    }
+
+    .features-title {
+      font-size: 32px;
+      font-weight: 700;
+      color: white;
+      margin-bottom: 32px;
+      text-align: center;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 24px;
+    }
+
+    .feature-item {
+      padding: 24px;
+      background: rgba(255, 255, 255, 0.03);
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .feature-icon {
+      font-size: 32px;
+      margin-bottom: 12px;
+    }
+
+    .feature-name {
+      font-size: 18px;
+      font-weight: 600;
+      color: white;
+      margin-bottom: 8px;
+    }
+
+    .feature-desc {
+      font-size: 14px;
+      color: #94a3b8;
+      line-height: 1.5;
+    }
+
+    .tech-badge {
+      display: inline-block;
+      padding: 6px 12px;
+      background: rgba(245, 158, 11, 0.1);
+      border: 1px solid rgba(245, 158, 11, 0.3);
+      border-radius: 16px;
+      color: #f59e0b;
+      font-size: 12px;
+      font-weight: 600;
+      margin-right: 8px;
+      margin-bottom: 8px;
+    }
+
+    @media (max-width: 768px) {
+      .demo-header h1 {
+        font-size: 36px;
+      }
+
+      .widgets-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="demo-container">
+    <!-- Header -->
+    <div class="demo-header">
+      <h1>FreightFlow AI Quote Widgets</h1>
+      <p>Three professional, production-ready React components for instant freight quotes across all shipping modes</p>
+    </div>
+
+    <!-- Widgets Overview -->
+    <div class="widgets-grid">
+      <!-- LTL/FTL Widget -->
+      <div class="widget-card">
+        <div class="widget-title">🚚 LTL / FTL Widget</div>
+        <div class="widget-description">
+          Comprehensive truckload freight quoting with freight class calculator, accessorial services, and dimensional inputs. Perfect for domestic ground shipping.
+        </div>
+        <div style="margin-bottom: 16px;">
+          <span class="tech-badge">React</span>
+          <span class="tech-badge">18 Freight Classes</span>
+          <span class="tech-badge">9 Accessorials</span>
+        </div>
+        <a href="#ltl-ftl" class="widget-link">
+          View Widget →
+        </a>
+      </div>
+
+      <!-- LCL/FCL Widget -->
+      <div class="widget-card">
+        <div class="widget-title">🌊 LCL / FCL Widget</div>
+        <div class="widget-description">
+          Ocean freight container booking with support for 6 container types, port selection, incoterms, and hazmat cargo. Built for international shipping.
+        </div>
+        <div style="margin-bottom: 16px;">
+          <span class="tech-badge">React</span>
+          <span class="tech-badge">6 Container Types</span>
+          <span class="tech-badge">11 Incoterms</span>
+        </div>
+        <a href="#lcl-fcl" class="widget-link ocean">
+          View Widget →
+        </a>
+      </div>
+
+      <!-- Air/Parcel Widget -->
+      <div class="widget-card">
+        <div class="widget-title">✈️ Air / Parcel Widget</div>
+        <div class="widget-description">
+          Express air freight and parcel delivery with service level selection, multiple package types, and add-on services like insurance and Saturday delivery.
+        </div>
+        <div style="margin-bottom: 16px;">
+          <span class="tech-badge">React</span>
+          <span class="tech-badge">3 Service Levels</span>
+          <span class="tech-badge">5 Package Types</span>
+        </div>
+        <a href="#air-parcel" class="widget-link air">
+          View Widget →
+        </a>
+      </div>
+    </div>
+
+    <!-- Features Section -->
+    <div class="features-section">
+      <div class="features-title">Widget Features</div>
+      <div class="features-grid">
+        <div class="feature-item">
+          <div class="feature-icon">🎨</div>
+          <div class="feature-name">Distinctive Design</div>
+          <div class="feature-desc">Each widget has a unique color scheme and aesthetic while maintaining cohesive branding</div>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-icon">⚡</div>
+          <div class="feature-name">Instant Quotes</div>
+          <div class="feature-desc">Real-time rate calculations with animated loading states and result displays</div>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-icon">📱</div>
+          <div class="feature-name">Fully Responsive</div>
+          <div class="feature-desc">Optimized for all screen sizes with touch-friendly controls and mobile layouts</div>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-icon">✨</div>
+          <div class="feature-name">Smooth Animations</div>
+          <div class="feature-icon">Custom CSS animations for form interactions, button states, and result reveals</div>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-icon">🔧</div>
+          <div class="feature-name">Easy Integration</div>
+          <div class="feature-desc">Drop-in React components ready to connect to your backend APIs</div>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-icon">✅</div>
+          <div class="feature-name">Form Validation</div>
+          <div class="feature-desc">Built-in HTML5 validation with clear error states and user feedback</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Integration Instructions -->
+    <div class="features-section" style="margin-top: 40px;">
+      <div class="features-title">Integration Guide</div>
+      <div style="color: #94a3b8; line-height: 1.8; max-width: 800px; margin: 0 auto;">
+        <h3 style="color: white; margin-bottom: 16px; font-size: 20px;">Quick Start</h3>
+        <p style="margin-bottom: 16px;">
+          1. Import the widget component into your React application:<br>
+          <code style="background: rgba(255,255,255,0.1); padding: 2px 8px; border-radius: 4px; color: #f59e0b;">
+            import LTL_FTL_Widget from './LTL_FTL_Widget';
+          </code>
+        </p>
+        <p style="margin-bottom: 16px;">
+          2. Add the component to your page:<br>
+          <code style="background: rgba(255,255,255,0.1); padding: 2px 8px; border-radius: 4px; color: #f59e0b;">
+            &lt;LTL_FTL_Widget /&gt;
+          </code>
+        </p>
+        <p style="margin-bottom: 16px;">
+          3. Connect to your backend by replacing the simulated API call in the <code style="background: rgba(255,255,255,0.1); padding: 2px 8px; border-radius: 4px; color: #f59e0b;">handleSubmit</code> function with your actual endpoint.
+        </p>
+        <p style="margin-top: 24px;">
+          <strong style="color: white;">Files Generated:</strong><br>
+          • LTL_FTL_Widget.jsx - Land freight quote widget<br>
+          • LCL_FCL_Widget.jsx - Ocean freight quote widget<br>
+          • Air_Parcel_Widget.jsx - Air/express freight quote widget
+        </p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

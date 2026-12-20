@@ -1,0 +1,92 @@
+%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#F59E0B', 'primaryTextColor': '#1A1A2E'}}}%%
+
+graph LR
+    subgraph NAV["🧭 NAVIGATION STRUCTURE"]
+        direction TB
+        
+        subgraph SIDEBAR["Left Sidebar"]
+            LOGO["FreightFlow AI Logo"]
+            
+            subgraph MAIN_NAV["Main Navigation"]
+                HOME["🏠 Command Center"]
+                
+                subgraph QUOTES_SEC["📋 Quotes"]
+                    Q_ALL["All Quotes"]
+                    Q_NEW["New Quote"]
+                    Q_PEND["Pending"]
+                    Q_ACC["Accepted"]
+                end
+                
+                subgraph SHIP_SEC["🚚 Shipments"]
+                    S_ALL["All Shipments"]
+                    S_ACTIVE["Active"]
+                    S_DELIV["Delivered"]
+                    S_TRACK["Track"]
+                end
+                
+                subgraph BOOK_SEC["📦 Bookings"]
+                    B_ALL["All Bookings"]
+                    B_NEW["New Booking"]
+                    B_SCHED["Schedule"]
+                end
+                
+                subgraph ARR_SEC["⚓ Arrivals"]
+                    A_NOTICES["Arrival Notices"]
+                    A_PENDING["Pending Customs"]
+                    A_CFS["CFS Inventory"]
+                end
+                
+                subgraph FIN_SEC["💰 Finance"]
+                    F_INV["Invoices"]
+                    F_PAY["Payments"]
+                    F_REP["Reports"]
+                end
+            end
+            
+            subgraph ADMIN_NAV["Admin Section"]
+                AD_USERS["👥 Users"]
+                AD_CUST["🏢 Customers"]
+                AD_CARR["🚛 Carriers"]
+                AD_RATES["📊 Rates"]
+                AD_SET["⚙️ Settings"]
+                AD_INT["🔗 Integrations"]
+            end
+        end
+        
+        subgraph TOPBAR["Top Bar"]
+            SEARCH["🔍 Global Search"]
+            NOTIF["🔔 Notifications"]
+            EMAIL["📧 Email Queue"]
+            QUICK["⚡ Quick Actions"]
+            PROFILE["👤 Profile"]
+        end
+        
+        subgraph CONTENT["Content Area"]
+            HEADER["Page Header + Breadcrumbs"]
+            FILTERS["Filter Bar"]
+            MAIN["Main Content"]
+            DETAIL["Detail Panel / Modal"]
+        end
+    end
+    
+    %% Connections
+    LOGO --> HOME
+    HOME --> QUOTES_SEC
+    QUOTES_SEC --> SHIP_SEC
+    SHIP_SEC --> BOOK_SEC
+    BOOK_SEC --> ARR_SEC
+    ARR_SEC --> FIN_SEC
+    FIN_SEC --> ADMIN_NAV
+    
+    TOPBAR --> CONTENT
+    SIDEBAR --> CONTENT
+    
+    classDef navStyle fill:#1E3A5F,stroke:#06B6D4,color:#fff
+    classDef sectionStyle fill:#F59E0B,stroke:#D97706,color:#fff
+    classDef contentStyle fill:#10B981,stroke:#059669,color:#fff
+    
+    class HOME,SEARCH,NOTIF,EMAIL,QUICK,PROFILE navStyle
+    class Q_ALL,Q_NEW,Q_PEND,Q_ACC,S_ALL,S_ACTIVE,S_DELIV,S_TRACK,B_ALL,B_NEW,B_SCHED sectionStyle
+    class A_NOTICES,A_PENDING,A_CFS,F_INV,F_PAY,F_REP sectionStyle
+    class AD_USERS,AD_CUST,AD_CARR,AD_RATES,AD_SET,AD_INT sectionStyle
+    class HEADER,FILTERS,MAIN,DETAIL contentStyle

@@ -1,0 +1,7 @@
+{
+  "name": "FreightFlow Pro",
+  "description": "A comprehensive end-to-end logistics and freight forwarding management platform featuring real-time tracking, AI-powered quoting, and automated warehouse operations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
