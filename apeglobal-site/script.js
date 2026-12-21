@@ -63,6 +63,22 @@ const HUB_DATA = {
     focus: "Canal corridors, regional distribution",
     timezone: "UTC-5 (EST)"
   },
+  medellin: {
+    heading: "Medellín hub",
+    summary:
+      "Andean commercial and logistics operations center connecting Colombian exporters and importers with Miami, Panama, and Cartagena/Buenaventura port gateways.",
+    role: "Colombia commercial and freight hub (MDE)",
+    focus: "Air cargo, ocean consolidation, customs coordination",
+    timezone: "UTC-5 (COT)"
+  },
+  venezuela: {
+    heading: "Caracas and Valencia corridor",
+    summary:
+      "Dual commercial and industrial presence linking Caracas headquarters with Valencia manufacturing and the La Guaira and Puerto Cabello ocean gateways.",
+    role: "Venezuela commercial and industrial gateway",
+    focus: "Ocean FCL/LCL, US consolidation, port clearance",
+    timezone: "UTC-4 (VET)"
+  },
   saopaulo: {
     heading: "São Paulo office",
     summary:
@@ -70,6 +86,30 @@ const HUB_DATA = {
     role: "South America gateway (via Santos / GRU)",
     focus: "Import/export automation, enterprise AI",
     timezone: "UTC-3 (BRT)"
+  },
+  buenosaires: {
+    heading: "Buenos Aires gateway",
+    summary:
+      "Southern Cone maritime and air operations hub coordinating container flows through the Port of Buenos Aires and Ezeiza (EZE) across Atlantic trade lanes.",
+    role: "Argentina Atlantic gateway (EZE / BUE)",
+    focus: "Ocean freight, air cargo, regional trade",
+    timezone: "UTC-3 (ART)"
+  },
+  santiago: {
+    heading: "Santiago hub",
+    summary:
+      "Pacific corridor operations connecting Santiago with San Antonio and Valparaíso deep-water ports and Arturo Merino Benítez (SCL) air cargo lanes.",
+    role: "Chile Pacific gateway (SCL / Valparaíso)",
+    focus: "Pacific ocean lanes, perishables, air freight",
+    timezone: "UTC-3 / UTC-4 (CLT)"
+  },
+  mendoza: {
+    heading: "Mendoza corridor",
+    summary:
+      "Bi-oceanic Andean hub bridging Argentina and Chile via the Paso Cristo Redentor corridor, linking inland production with Pacific and Atlantic ports.",
+    role: "Andean bi-oceanic overland hub",
+    focus: "Cross-border trucking, wine & agri exports, multimodal",
+    timezone: "UTC-3 (ART)"
   }
 };
 
@@ -207,7 +247,12 @@ if (
         "Select an existing Ape Global gateway tab and read its public operations summary.",
       inputSchema: {
         type: "object",
-        properties: { hub: { type: "string", enum: ["miami", "panama", "saopaulo"] } },
+        properties: {
+          hub: {
+            type: "string",
+            enum: ["miami", "panama", "medellin", "venezuela", "saopaulo", "buenosaires", "santiago", "mendoza"]
+          }
+        },
         required: ["hub"],
         additionalProperties: false
       },
