@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ape Global | Automated Freight Software for the Americas</title>
+  <meta
+    name="description"
+    content="Ape Global builds automated freight quoting, tracking, and AI logistics software connecting Miami, Panama City, and São Paulo through FlowAI."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="icon" href="favicon.ico" sizes="32x32" />
+  <link rel="icon" type="image/png" href="assets/favicon.png?v=2" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Ape Global home">
+        <img
+          src="assets/ape-global-logo-light.png"
+          alt="Ape Global Automated Logistics"
+          class="brand-logo brand-logo-light"
+          width="1074"
+          height="242"
+        />
+        <img
+          src="assets/ape-global-logo-dark.png"
+          alt=""
+          aria-hidden="true"
+          class="brand-logo brand-logo-dark"
+          width="1074"
+          height="242"
+        />
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        type="button"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="nav-links"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="7" x2="21" y2="7" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="17" x2="21" y2="17" />
+        </svg>
+      </button>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+        <a href="#platform" class="nav-link">Platform</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#americas" class="nav-link">Americas</a>
+        <a href="#about" class="nav-link">About</a>
+        <a
+          href="https://5uvc32-xjlt-4ifj-k7qu.n7e.xano.io/"
+          class="nav-action"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Sign in to FlowAI
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Full-bleed Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="assets/hero-port.jpg"
+          alt=""
+          class="hero-image"
+          width="1920"
+          height="1080"
+        />
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-content">
+        <h1 class="hero-title" id="hero-title">Freight software built for the Americas</h1>
+        <p class="hero-subcopy">
+          Automated quoting, container tracking, and AI operations connecting Miami, Panama City, and São Paulo inside FlowAI.
+        </p>
+        <a
+          href="https://5uvc32-xjlt-4ifj-k7qu.n7e.xano.io/"
+          class="btn-primary"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Sign in to FlowAI
+        </a>
+      </div>
+    </section>
+
+    <!-- FlowAI Interactive Platform Stage -->
+    <section class="section" id="platform" aria-labelledby="platform-heading">
+      <div class="container">
+        <div class="workbench-header reveal">
+          <div>
+            <h2 class="section-heading" id="platform-heading">One command center for every mode</h2>
+            <p class="section-intro">
+              FlowAI unifies ocean, air, and ground operations alongside carrier integrations like Amass so logistics teams quote and track from a single workspace.
+            </p>
+          </div>
+
+          <div class="segmented" role="tablist" aria-label="Freight mode preview">
+            <button class="segmented-btn" type="button" role="tab" aria-selected="true" data-mode="ocean">
+              Ocean LCL &amp; FCL
+            </button>
+            <button class="segmented-btn" type="button" role="tab" aria-selected="false" data-mode="air">
+              Air freight
+            </button>
+            <button class="segmented-btn" type="button" role="tab" aria-selected="false" data-mode="ground">
+              Trucking LTL
+            </button>
+          </div>
+        </div>
+
+        <div class="workbench-stage reveal">
+          <div class="workbench-grid">
+            <div class="workbench-main">
+              <h3 class="workbench-title" id="mode-title">Ocean LCL and FCL quoting</h3>
+              <p class="workbench-desc" id="mode-description">
+                Compare consolidated and full-container routing options between US gateways and Latin American hubs inside FlowAI, complete with destination charge visibility and CFS tracking.
+              </p>
+
+              <table class="lane-table" aria-label="Illustrative trade lane schedules">
+                <thead>
+                  <tr>
+                    <th scope="col">Corridor</th>
+                    <th scope="col">Typical transit</th>
+                    <th scope="col">Schedule</th>
+                  </tr>
+                </thead>
+                <tbody id="mode-table-body">
+                  <tr>
+                    <td>Miami to Panama City</td>
+                    <td>4 to 6 days</td>
+                    <td>Weekly</td>
+                  </tr>
+                  <tr>
+                    <td>Miami to Santos (São Paulo)</td>
+                    <td>14 to 18 days</td>
+                    <td>Weekly</td>
+                  </tr>
+                  <tr>
+                    <td>Santos to Miami</td>
+                    <td>15 to 19 days</td>
+                    <td>Weekly</td>
+                  </tr>
+                </tbody>
+              </table>
+              <p class="lane-note">Illustrative corridor overview. Live carrier rates require an invite-only FlowAI account.</p>
+            </div>
+
+            <div class="workbench-side">
+              <div>
+                <h3 class="workbench-title">Included in FlowAI</h3>
+                <ul class="feature-list" id="mode-features">
+                  <li>Side-by-side ocean carrier and CFS comparisons</li>
+                  <li>Automated arrival alerts and last-free-day tracking</li>
+                  <li>Direct handoff from quote approval to booking</li>
+                </ul>
+              </div>
+
+              <div>
+                <a href="#contact" class="btn-dark">Request FlowAI access</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Editorial Rows -->
+    <section class="section section-surface" id="services" aria-labelledby="services-heading">
+      <div class="container services-layout">
+        <div class="reveal">
+          <h2 class="section-heading" id="services-heading">Technology built by freight operators</h2>
+          <p class="section-intro">
+            We combine logistics domain knowledge with modern data engineering to replace manual spreadsheets, slow rate requests, and disconnected tracking portals.
+          </p>
+        </div>
+
+        <div class="services-list reveal">
+          <article class="service-row">
+            <h3>Data strategy and architecture</h3>
+            <p>Unify carrier rate sheets, shipment milestones, and customer records into clean, query-ready pipelines that stay accurate across teams.</p>
+          </article>
+          <article class="service-row">
+            <h3>Predictive analytics</h3>
+            <p>Flag free-time risk, transit delays, and margin variance early so operations teams act before demurrage and detention accrue.</p>
+          </article>
+          <article class="service-row">
+            <h3>AI workflow implementation</h3>
+            <p>Deploy practical automation for parsing quote emails, matching freight classes, drafting customer updates, and syncing partner APIs.</p>
+          </article>
+          <article class="service-row">
+            <h3>Shipping and trade consulting</h3>
+            <p>Align carrier partnerships, US-to-LATAM gateway routing, and digital customer onboarding around how your freight business actually runs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Americas Network -->
+    <section class="section section-dark" id="americas" aria-labelledby="americas-heading">
+      <div class="container americas-grid">
+        <div class="corridor-visual reveal">
+          <img
+            src="assets/corridor-americas.jpg"
+            alt="Cargo ship wakes crossing deep blue Atlantic waters near a coastal skyline"
+            class="corridor-image"
+            width="1200"
+            height="800"
+          />
+        </div>
+
+        <div class="reveal">
+          <h2 class="section-heading" id="americas-heading">Anchored across three key gateways</h2>
+          <p class="section-intro">
+            Our teams operate directly inside the corridors linking North, Central, and South America, pairing local customs and port familiarity with shared software.
+          </p>
+
+          <div class="hub-tabs" role="tablist" aria-label="Ape Global hubs">
+            <button class="hub-tab" type="button" role="tab" aria-selected="true" data-hub="miami">Miami</button>
+            <button class="hub-tab" type="button" role="tab" aria-selected="false" data-hub="panama">Panama City</button>
+            <button class="hub-tab" type="button" role="tab" aria-selected="false" data-hub="saopaulo">São Paulo</button>
+          </div>
+
+          <div class="hub-panel" role="tabpanel">
+            <h3 id="hub-heading">Miami gateway</h3>
+            <p id="hub-summary">
+              Primary US consolidation and operations hub connecting North American inland freight with ocean and air lanes into Central and South America.
+            </p>
+            <div class="hub-meta">
+              <div>
+                <strong id="hub-role">North America HQ and consolidation hub</strong>
+                Role
+              </div>
+              <div>
+                <strong id="hub-focus">Ocean LCL, air cargo, domestic trucking</strong>
+                Core focus
+              </div>
+              <div>
+                <strong id="hub-timezone">UTC-5 (EST)</strong>
+                Time zone
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Contact -->
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container contact-grid">
+        <div class="about-copy reveal">
+          <h2 class="section-heading" id="about-heading">Built by veterans, focused on clarity</h2>
+          <p>
+            Founded in the United States in 2021 by logistics veterans with more than 20 years of industry experience, Ape Global builds software that fits real forwarding workflows instead of forcing teams to adapt to generic tools.
+          </p>
+          <p>
+            Through FlowAI, partners and shippers access invite-only command center tools covering quoting, container visibility, and automated customer communication across Miami, Panama City, and São Paulo.
+          </p>
+
+          <div class="direct-links">
+            <a href="mailto:ape@apeglobal.io" class="direct-link">
+              ape@apeglobal.io
+              <span>Email</span>
+            </a>
+            <a
+              href="https://wa.me/19546508671?text=Hello%20Ape%20Global%2C%20I%20would%20like%20to%20learn%20more%20about%20FlowAI."
+              class="direct-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              +1 (954) 650-8671
+              <span>WhatsApp</span>
+            </a>
+            <a
+              href="https://5uvc32-xjlt-4ifj-k7qu.n7e.xano.io/"
+              class="direct-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              FlowAI Command Center
+              <span>Existing users</span>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="access-form" novalidate>
+          <h3 id="contact">Request an invite or consultation</h3>
+
+          <div class="form-field">
+            <label for="contact-name">Full name</label>
+            <input id="contact-name" name="name" type="text" required placeholder="Alex Rivera" />
+          </div>
+
+          <div class="form-field">
+            <label for="contact-email">Work email</label>
+            <input id="contact-email" name="email" type="email" required placeholder="you@company.com" />
+          </div>
+
+          <div class="form-field">
+            <label for="contact-interest">What are you looking for?</label>
+            <select id="contact-interest" name="interest">
+              <option value="FlowAI workspace invite">FlowAI workspace invite</option>
+              <option value="Data analytics and AI project">Data analytics and AI project</option>
+              <option value="Ocean, air, or trucking rates">Ocean, air, or trucking rates</option>
+              <option value="Carrier or API integration">Carrier or API integration</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="contact-message">Lane or project notes</label>
+            <textarea id="contact-message" name="message" rows="3" placeholder="Share your main corridors, volumes, or workflow goals"></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary">Send inquiry</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a href="#top" class="brand footer-brand" aria-label="Ape Global home">
+            <img
+              src="assets/ape-global-logo-light.png"
+              alt="Ape Global Automated Logistics"
+              class="brand-logo footer-logo"
+              width="1074"
+              height="242"
+            />
+          </a>
+          <p class="footer-desc">
+            Automated logistics software, data engineering, and freight operations across Miami, Panama City, and São Paulo.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Site</h3>
+          <ul class="footer-list">
+            <li><a href="#platform">Platform</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#americas">Americas</a></li>
+            <li><a href="#about">About</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Portal &amp; contact</h3>
+          <ul class="footer-list">
+            <li>
+              <a href="https://5uvc32-xjlt-4ifj-k7qu.n7e.xano.io/" target="_blank" rel="noopener noreferrer">
+                Sign in to FlowAI
+              </a>
+            </li>
+            <li><a href="mailto:ape@apeglobal.io">ape@apeglobal.io</a></li>
+            <li>
+              <a href="https://wa.me/19546508671" target="_blank" rel="noopener noreferrer">
+                WhatsApp +1 (954) 650-8671
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Ape Global. All rights reserved.</span>
+        <a href="https://www.apeglobal.io/privacy-policy" target="_blank" rel="noopener noreferrer">Privacy policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
