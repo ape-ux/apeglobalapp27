@@ -925,6 +925,10 @@ textarea {
     line-height: 1.25;
   }
 
+  .hub-tab:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+
   .lane-table th,
   .lane-table td {
     font-size: var(--text-sm);
