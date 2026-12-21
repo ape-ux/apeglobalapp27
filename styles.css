@@ -537,29 +537,37 @@ textarea {
 .hub-tabs {
   display: flex;
   flex-wrap: wrap;
-  gap: 0;
+  gap: 0.5rem;
   margin-top: 2rem;
+  padding-bottom: 1.25rem;
   border-bottom: 1px solid var(--border-dark);
 }
 
 .hub-tab {
   appearance: none;
-  border: 0;
+  border: 1px solid var(--border-dark);
+  border-radius: var(--radius);
   background: transparent;
-  padding: 0.8rem 1.4rem 0.8rem 0;
-  margin-right: 1rem;
-  font-size: var(--text-body);
+  padding: 0.5rem 0.9rem;
+  font-size: var(--text-sm);
   font-weight: 600;
   color: var(--ink-on-dark-muted);
-  border-bottom: 2px solid transparent;
-  margin-bottom: -1px;
   cursor: pointer;
-  transition: color 160ms var(--ease), border-color 160ms var(--ease);
+  white-space: nowrap;
+  transition: color 160ms var(--ease),
+    border-color 160ms var(--ease),
+    background-color 160ms var(--ease);
+}
+
+.hub-tab:hover {
+  color: #ffffff;
+  border-color: rgba(248, 250, 252, 0.34);
 }
 
 .hub-tab[aria-selected="true"] {
   color: #ffffff;
-  border-bottom-color: var(--accent);
+  background-color: var(--accent);
+  border-color: var(--accent);
 }
 
 .hub-panel {
@@ -904,16 +912,17 @@ textarea {
   }
 
   .hub-tabs {
-    flex-wrap: nowrap;
-    gap: 1.1rem;
-    overflow: visible;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.5rem;
   }
 
   .hub-tab {
-    padding: 0.75rem 0;
-    margin-right: 0;
-    font-size: var(--text-sm);
-    white-space: nowrap;
+    padding: 0.55rem 0.65rem;
+    font-size: 0.8125rem;
+    text-align: center;
+    white-space: normal;
+    line-height: 1.25;
   }
 
   .lane-table th,

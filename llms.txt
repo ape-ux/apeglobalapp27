@@ -1,13 +1,13 @@
 # Ape Global
 
-> Automated freight software for the Americas: FlowAI quoting, container visibility, AI operations, and logistics technology services connecting Miami, Panama City, and São Paulo.
+> Automated freight software for the Americas: FlowAI quoting, container visibility, AI operations, and logistics technology services connecting Miami, Panama City, Medellín, Caracas & Valencia, São Paulo, Buenos Aires, Santiago, and Mendoza.
 
 ## Public website
 
 - [Homepage](https://www.apeglobal.io/): Freight software, services, regional gateways, company background, and contact information.
 - [Platform](https://www.apeglobal.io/#platform): Ocean, air, and ground freight software; schedules shown are illustrative, not live rates.
 - [Services](https://www.apeglobal.io/#services): Data strategy and architecture, predictive analytics, AI workflow implementation, and shipping and trade consulting.
-- [Americas](https://www.apeglobal.io/#americas): Miami, Panama City, and São Paulo gateways.
+- [Americas](https://www.apeglobal.io/#americas): Miami, Panama City, Medellín, Caracas & Valencia, São Paulo, Buenos Aires, Santiago, and Mendoza gateways.
 - [About](https://www.apeglobal.io/#about): Founded in the United States in 2021 by logistics veterans.
 - [Contact](https://www.apeglobal.io/#contact): Request an invite or consultation. The form opens an email draft rather than sending a server-side request.
 - [Privacy Policy](https://www.apeglobal.io/privacy-policy): Public website and direct inquiry privacy practices for Ape Global LLC.

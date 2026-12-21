@@ -1,6 +1,6 @@
 # Ape Global
 
-> Automated freight quoting, container tracking, and AI logistics software connecting Miami, Panama City, and São Paulo through FlowAI.
+> Automated freight quoting, container tracking, and AI logistics software connecting Miami, Panama City, Medellín, Caracas & Valencia, São Paulo, Buenos Aires, Santiago, and Mendoza through FlowAI.
 
 ## Platform: FlowAI
 
@@ -29,7 +29,12 @@ The trade lane schedules on the website are illustrative, not live quotes. Live 
 
 - **Miami:** North America HQ and consolidation hub; ocean LCL, air cargo, and domestic trucking.
 - **Panama City:** Central America and transshipment hub; Canal corridors and regional distribution.
+- **Medellín:** Colombia commercial and freight hub (MDE); air cargo, ocean consolidation, and customs coordination.
+- **Caracas & Valencia:** Venezuela commercial and industrial gateway; ocean FCL/LCL, US consolidation, and La Guaira / Puerto Cabello port clearance.
 - **São Paulo:** South America gateway via Santos / GRU; import/export automation and enterprise AI.
+- **Buenos Aires:** Argentina Atlantic gateway (EZE / BUE); ocean freight, air cargo, and regional trade.
+- **Santiago:** Chile Pacific gateway (SCL / Valparaíso / San Antonio); Pacific ocean lanes, perishables, and air freight.
+- **Mendoza:** Andean bi-oceanic overland hub; cross-border trucking, wine and agri exports, and multimodal corridors linking Argentina and Chile.
 
 ## About
 
