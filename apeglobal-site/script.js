@@ -87,6 +87,14 @@ const HUB_DATA = {
     focus: "Import/export automation, enterprise AI",
     timezone: "UTC-3 (BRT)"
   },
+  santacruz: {
+    heading: "Santa Cruz de la Sierra hub",
+    summary:
+      "Bolivia's primary commercial and logistics center connecting Viru Viru (VVI) air cargo and inland industry with Pacific and Atlantic ocean gateways.",
+    role: "Bolivia commercial and heartland hub (VVI)",
+    focus: "Air freight, Pacific/Atlantic port transit, overland",
+    timezone: "UTC-4 (BOT)"
+  },
   buenosaires: {
     heading: "Buenos Aires gateway",
     summary:
@@ -250,7 +258,7 @@ if (
         properties: {
           hub: {
             type: "string",
-            enum: ["miami", "panama", "medellin", "venezuela", "saopaulo", "buenosaires", "santiago", "mendoza"]
+            enum: ["miami", "panama", "medellin", "venezuela", "saopaulo", "santacruz", "buenosaires", "santiago", "mendoza"]
           }
         },
         required: ["hub"],
