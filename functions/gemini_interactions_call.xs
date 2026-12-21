@@ -46,7 +46,7 @@ function gemini_interactions_call {
     }
 
     var $started_at {
-      value = now
+      value = now|to_timestamp
     }
 
     var $request_body {
@@ -76,7 +76,7 @@ function gemini_interactions_call {
     } as $api_resp
 
     var $latency_ms {
-      value = (now - $started_at) * 1000
+      value = (now|to_timestamp) - $started_at
     }
 
     var $status_code {
@@ -166,23 +166,23 @@ function gemini_interactions_call {
     }
 
     var $input_tokens {
-      value = $raw_result|get:"usage.total_input_tokens":0
+      value = ($raw_result|get:"usage.total_input_tokens":0)|to_int
     }
 
     var $output_tokens {
-      value = $raw_result|get:"usage.total_output_tokens":0
+      value = ($raw_result|get:"usage.total_output_tokens":0)|to_int
     }
 
     var $thought_tokens {
-      value = $raw_result|get:"usage.total_thought_tokens":0
+      value = ($raw_result|get:"usage.total_thought_tokens":0)|to_int
     }
 
     var $cached_tokens {
-      value = $raw_result|get:"usage.total_cached_tokens":0
+      value = ($raw_result|get:"usage.total_cached_tokens":0)|to_int
     }
 
     var $total_tokens {
-      value = $raw_result|get:"usage.total_tokens":0
+      value = ($raw_result|get:"usage.total_tokens":0)|to_int
     }
 
     var $interaction_id {
