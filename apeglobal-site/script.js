@@ -79,7 +79,7 @@ const menuToggle = document.getElementById("menu-toggle");
 const navLinks = document.getElementById("nav-links");
 
 function syncHeaderState() {
-  if (!header) return;
+  if (!header || header.dataset.staticHeader === "true") return;
   header.classList.toggle("is-scrolled", window.scrollY > 36);
 }
 
@@ -163,6 +163,71 @@ function renderHub(hubKey) {
 hubButtons.forEach((btn) => {
   btn.addEventListener("click", () => renderHub(btn.dataset.hub));
 });
+
+// Progressive enhancement: browser agents can select the existing public previews.
+// These tools do not quote freight, book shipments, or submit contact inquiries.
+if (
+  modeTitle &&
+  hubHeading &&
+  navigator.modelContext &&
+  typeof navigator.modelContext.registerTool === "function"
+) {
+  const previewTools = [
+    {
+      name: "preview_freight_mode",
+      description:
+        "Select an existing public FlowAI freight-mode preview. Schedules are illustrative, not live rates; no booking is performed.",
+      inputSchema: {
+        type: "object",
+        properties: { mode: { type: "string", enum: ["ocean", "air", "ground"] } },
+        required: ["mode"],
+        additionalProperties: false
+      },
+      execute: async ({ mode }) => {
+        if (!Object.prototype.hasOwnProperty.call(MODE_DATA, mode)) {
+          throw new Error("Unknown freight mode");
+        }
+        renderMode(mode);
+        return {
+          content: [
+            {
+              type: "text",
+              text: JSON.stringify({
+                ...MODE_DATA[mode],
+                note: "Illustrative only. Live rates require an invite-only FlowAI account."
+              })
+            }
+          ]
+        };
+      }
+    },
+    {
+      name: "preview_americas_hub",
+      description:
+        "Select an existing Ape Global gateway tab and read its public operations summary.",
+      inputSchema: {
+        type: "object",
+        properties: { hub: { type: "string", enum: ["miami", "panama", "saopaulo"] } },
+        required: ["hub"],
+        additionalProperties: false
+      },
+      execute: async ({ hub }) => {
+        if (!Object.prototype.hasOwnProperty.call(HUB_DATA, hub)) {
+          throw new Error("Unknown gateway");
+        }
+        renderHub(hub);
+        return { content: [{ type: "text", text: JSON.stringify(HUB_DATA[hub]) }] };
+      }
+    }
+  ];
+  previewTools.forEach((tool) => {
+    try {
+      navigator.modelContext.registerTool(tool);
+    } catch (error) {
+      // Experimental API availability must never affect ordinary browser controls.
+    }
+  });
+}
 
 // Request access form (opens pre-filled email draft)
 const accessForm = document.getElementById("access-form");

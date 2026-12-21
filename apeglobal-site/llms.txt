@@ -1,0 +1,25 @@
+# Ape Global
+
+> Automated freight software for the Americas: FlowAI quoting, container visibility, AI operations, and logistics technology services connecting Miami, Panama City, and São Paulo.
+
+## Public website
+
+- [Homepage](https://www.apeglobal.io/): Freight software, services, regional gateways, company background, and contact information.
+- [Platform](https://www.apeglobal.io/#platform): Ocean, air, and ground freight software; schedules shown are illustrative, not live rates.
+- [Services](https://www.apeglobal.io/#services): Data strategy and architecture, predictive analytics, AI workflow implementation, and shipping and trade consulting.
+- [Americas](https://www.apeglobal.io/#americas): Miami, Panama City, and São Paulo gateways.
+- [About](https://www.apeglobal.io/#about): Founded in the United States in 2021 by logistics veterans.
+- [Contact](https://www.apeglobal.io/#contact): Request an invite or consultation. The form opens an email draft rather than sending a server-side request.
+- [Privacy Policy](https://www.apeglobal.io/privacy-policy): Public website and direct inquiry privacy practices for Ape Global LLC.
+
+## Machine-readable resources
+
+- [Homepage Markdown](https://www.apeglobal.io/homepage.md): Public website summary, also available at the homepage with Accept: text/markdown.
+- [Sitemap](https://www.apeglobal.io/sitemap.xml): Canonical public page inventory (homepage and privacy policy).
+- [MCP server card](https://www.apeglobal.io/.well-known/mcp/server-card.json): Discovery for the read-only public-information MCP endpoint at https://www.apeglobal.io/mcp.
+
+## Contact and access
+
+Email: ape@apeglobal.io. WhatsApp: +1 (954) 650-8671. Contact links are on the homepage.
+
+FlowAI is invite-only; the existing external sign-in link is on the homepage. Public information and the MCP endpoint do not provide live carrier rates, booking, account access, or inquiry submission.
