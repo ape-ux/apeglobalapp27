@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "version": "1.0",
+  "protocolVersion": "2025-06-18",
+  "serverInfo": {
+    "name": "ape-global-public-information",
+    "title": "Ape Global",
+    "version": "1.0.0"
+  },
+  "description": "Read-only access to Ape Global public website information. No live freight rates, bookings, private FlowAI accounts, or inquiry submission.",
+  "iconUrl": "https://www.apeglobal.io/assets/favicon.png",
+  "documentationUrl": "https://www.apeglobal.io/llms.txt",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://www.apeglobal.io/mcp"
+  },
+  "capabilities": { "resources": {} },
+  "authentication": { "required": false, "schemes": [] },
+  "resources": [
+    {
+      "uri": "https://www.apeglobal.io/",
+      "name": "ape-global-homepage",
+      "title": "Ape Global public website",
+      "description": "Public platform, services, gateways, company background, and contact details in Markdown.",
+      "mimeType": "text/markdown"
+    },
+    {
+      "uri": "mcp://server-card.json",
+      "name": "server-card",
+      "title": "Ape Global MCP server card",
+      "mimeType": "application/json"
+    }
+  ]
+}

@@ -695,6 +695,59 @@ textarea {
   min-height: 1.4em;
 }
 
+/* Legal subpage */
+.legal-main {
+  padding-top: var(--nav-height);
+}
+
+.legal-hero {
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding-block: clamp(3rem, 6vw, 4.5rem);
+}
+
+.legal-meta {
+  margin: 0.5rem 0 0;
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+}
+
+.legal-prose {
+  max-width: 72ch;
+}
+
+.legal-prose h2 {
+  margin: 2.25rem 0 0.75rem;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.legal-prose p,
+.legal-prose li {
+  color: var(--ink-muted);
+}
+
+.legal-prose ul {
+  margin: 0.75rem 0 1.25rem;
+  padding-left: 1.25rem;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.legal-prose a {
+  color: var(--accent);
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.legal-prose a:hover {
+  color: var(--accent-hover);
+}
+
 /* Footer */
 .site-footer {
   background-color: var(--ink-strong);
