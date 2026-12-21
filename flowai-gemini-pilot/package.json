@@ -1,0 +1,22 @@
+{
+  "name": "flowai-gemini-pilot",
+  "version": "1.0.0",
+  "description": "Phase 1 multi-tenant Google Gemini AI pilot for Ape Global / FlowAI: Freight Document Intelligence and EN/ES/PT Quote Intake Assistant.",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "tsc && node dist/server.js",
+    "test": "tsc && node --test dist/tests/pilot.test.js"
+  },
+  "dependencies": {
+    "@google/genai": "^3.8.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
