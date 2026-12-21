@@ -412,6 +412,18 @@ textarea {
   gap: 2rem;
 }
 
+.platform-brand {
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.35rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.platform-logo {
+  height: 56px;
+  width: auto;
+  object-fit: contain;
+}
+
 .workbench-title {
   margin: 0 0 0.75rem;
   font-family: var(--font-display);
